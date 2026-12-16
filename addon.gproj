@@ -1,0 +1,8 @@
+GameProject {
+ ID "TTT_Zarichne_BoxerPlatoon"
+ GUID "9A51617F00312258"
+ TITLE "TTT Zarichne - Boxer Platoon"
+ Dependencies {
+  "79EB5C72D4EE1F0D" "923672B60120A1BA" "61732D4F7D980E9A" "58D0FB3206B6F859"
+ }
+}

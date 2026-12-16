@@ -1,0 +1,12 @@
+* text=auto
+
+*.c linguist-language=C
+
+*.edds binary
+*.xob binary
+*.anm binary
+*.fbx binary
+*.blend binary
+*.png binary
+*.tif binary
+*.wav binary

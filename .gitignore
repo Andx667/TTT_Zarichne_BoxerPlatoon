@@ -1,0 +1,16 @@
+# Enfusion files created by Workbench
+*.rdb
+UserMaps.desc
+
+# Never ignore .meta files: they hold the resource GUIDs.
+
+# Handler scripts of the EnfusionMCP Workbench bridge, remove before publishing
+Scripts/WorkbenchGame/EnfusionMCP/
+
+# Editors and OS
+.vscode/
+Thumbs.db
+desktop.ini
+
+# Claude Code, per machine
+.claude/settings.local.json
