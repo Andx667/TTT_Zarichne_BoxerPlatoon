@@ -1,5 +1,85 @@
 SCR_AIWorld : "{66048E60E9D7AB77}Prefabs/AI/SCR_AIWorld_Zarichne.et" {
- coords 4540 18.80 1400
+ coords 4540 18.8 1400
+}
+SCR_BaseGameMode TTT_GameMode : "{CB99F1B96052F86B}Prefabs/MP/Modes/TTT_LOB_GameMode.et" {
+ components {
+  SCR_GameModeSFManager "{6B2356590CBD574A}" {
+  }
+  TTT_LOB_LobbyComponent "{2AFEA38A8F3F9C5A}" {
+   m_sBriefingText "Boxer platoon east of Torske. Cross the BHL, take the trenches on the east edge of Torske, fight through the town to the bridge, take the high ground west of the river and hold it at the LoA against a counter-attack."
+   m_iDebriefTime 20
+  }
+ }
+ coords 4540 19.16 1390
+}
+$grp TTT_ZAR_MapLineEntity {
+ TTT_Line_BHL {
+  coords 3650 10 800
+  m_aPoints {
+   3650 0 800
+   3650 0 1400
+  }
+  m_sLabel "BHL"
+  m_Color 0.051 0.302 0.8 1
+  m_fWidth 3
+ }
+ TTT_Line_North {
+  coords 3650 10 1400
+  m_aPoints {
+   3650 0 1400
+   3000 0 1400
+   2600 0 1200
+   2300 0 1100
+   1750 0 1100
+  }
+  m_Color 0 0 0 1
+  m_fWidth 3
+ }
+ TTT_Line_South {
+  coords 3650 10 800
+  m_aPoints {
+   3650 0 800
+   2900 0 750
+   2500 0 800
+   2300 0 700
+   1750 0 600
+  }
+  m_Color 0 0 0 1
+  m_fWidth 3
+ }
+ TTT_Line_LoA {
+  coords 1750 10 600
+  m_aPoints {
+   1750 0 600
+   1750 0 1100
+  }
+  m_sLabel "LoA"
+  m_Color 0.051 0.302 0.8 1
+  m_fWidth 3
+ }
+}
+$grp SCR_AIGroup : "{12732CBB91C88C27}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_TTT_BW_Fleck_BoxerSquad.et" {
+ TTT_Squad1 {
+  coords 4515 19 1430
+  angles 0 -90 0
+  m_bTTT_LOB_Playable 1
+  m_sTTT_LOB_Name "Gruppe 1"
+  m_iTTT_LOB_Order 20
+ }
+ TTT_Squad2 {
+  coords 4515 18.82 1400
+  angles 0 -90 0
+  m_bTTT_LOB_Playable 1
+  m_sTTT_LOB_Name "Gruppe 2"
+  m_iTTT_LOB_Order 21
+ }
+ TTT_Squad3 {
+  coords 4515 18.36 1370
+  angles 0 -90 0
+  m_bTTT_LOB_Playable 1
+  m_sTTT_LOB_Name "Gruppe 3"
+  m_iTTT_LOB_Order 22
+ }
 }
 $grp Vehicle : "{1BEF75DDD16C0C54}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_TTT_BW_Fleck_BoxerSquadM2.et" {
  TTT_Boxer_M2_1 {
@@ -21,55 +101,8 @@ $grp Vehicle : "{8C93A2CCCB7E2CCE}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_T
   angles 0 -90 0
  }
 }
-$grp SCR_AIGroup : "{12732CBB91C88C27}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_TTT_BW_Fleck_BoxerSquad.et" {
- TTT_Squad1 {
-  coords 4515 19.00 1430
-  angles 0 -90 0
-  m_aUnitPrefabSlots {
-   "{09F59B8E0DC2C644}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_SquadLeader.et"
-   "{E0D4159A39B6350D}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_MachineGunner.et"
-   "{F516BE9F742ACB11}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AssistantMachineGunner.et"
-   "{880C6A36D5A49AB9}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_DeputyLeader.et"
-   "{6825738D331973EF}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AntiTank.et"
-   "{6825738D331973EF}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AntiTank.et"
-   "{F3181A2E559F50B1}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_EEH_Bravo.et"
-  }
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Gruppe 1"
-  m_iTTT_LOB_Order 20
- }
- TTT_Squad2 {
-  coords 4515 18.82 1400
-  angles 0 -90 0
-  m_aUnitPrefabSlots {
-   "{09F59B8E0DC2C644}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_SquadLeader.et"
-   "{E0D4159A39B6350D}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_MachineGunner.et"
-   "{F516BE9F742ACB11}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AssistantMachineGunner.et"
-   "{880C6A36D5A49AB9}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_DeputyLeader.et"
-   "{6825738D331973EF}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AntiTank.et"
-   "{6825738D331973EF}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AntiTank.et"
-   "{F3181A2E559F50B1}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_EEH_Bravo.et"
-  }
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Gruppe 2"
-  m_iTTT_LOB_Order 21
- }
- TTT_Squad3 {
-  coords 4515 18.36 1370
-  angles 0 -90 0
-  m_aUnitPrefabSlots {
-   "{09F59B8E0DC2C644}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_SquadLeader.et"
-   "{E0D4159A39B6350D}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_MachineGunner.et"
-   "{F516BE9F742ACB11}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AssistantMachineGunner.et"
-   "{880C6A36D5A49AB9}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_DeputyLeader.et"
-   "{6825738D331973EF}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AntiTank.et"
-   "{6825738D331973EF}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_AntiTank.et"
-   "{F3181A2E559F50B1}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_EEH_Bravo.et"
-  }
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Gruppe 3"
-  m_iTTT_LOB_Order 22
- }
+SCR_LoadoutManager : "{B54D08AEA74A5354}Prefabs/MP/Managers/Loadouts/LoadoutManager_Editor.et" {
+ coords 4540 17.39 1380
 }
 SCR_AIGroup TTT_PlatoonHQ : "{C5AA0435603AF6CB}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_TTT_BW_Fleck_BoxerPlatoonHQ.et" {
  coords 4515 18.39 1340
@@ -106,50 +139,4 @@ $grp SCR_AIGroup : "{F494496F0657CEEA}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_T
   m_sTTT_LOB_Name "Besatzung 4"
   m_iTTT_LOB_Order 33
  }
-}
-SCR_BaseGameMode TTT_GameMode : "{CB99F1B96052F86B}Prefabs/MP/Modes/TTT_LOB_GameMode.et" {
- components {
-  TTT_LOB_LobbyComponent "{2AFEA38A8F3F9C5A}" {
-   m_sBriefingText "Boxer platoon east of Torske. Cross the BHL, take the trenches on the east edge of Torske, fight through the town to the bridge, take the high ground west of the river and hold it at the LoA against a counter-attack."
-   m_iDebriefTime 20
-  }
- }
- coords 4540 19.16 1390
-}
-SCR_LoadoutManager : "{B54D08AEA74A5354}Prefabs/MP/Managers/Loadouts/LoadoutManager_Editor.et" {
- coords 4540 17.39 1380
-}
-TTT_ZAR_MapLineEntity TTT_Line_BHL {
- coords 3650 10 800
- m_aPoints {
-  3650 0 800 3650 0 1400
- }
- m_sLabel "BHL"
- m_Color 0.051 0.302 0.8 1
- m_fWidth 3
-}
-TTT_ZAR_MapLineEntity TTT_Line_North {
- coords 3650 10 1400
- m_aPoints {
-  3650 0 1400 3000 0 1400 2600 0 1200 2300 0 1100 1750 0 1100
- }
- m_Color 0 0 0 1
- m_fWidth 3
-}
-TTT_ZAR_MapLineEntity TTT_Line_South {
- coords 3650 10 800
- m_aPoints {
-  3650 0 800 2900 0 750 2500 0 800 2300 0 700 1750 0 600
- }
- m_Color 0 0 0 1
- m_fWidth 3
-}
-TTT_ZAR_MapLineEntity TTT_Line_LoA {
- coords 1750 10 600
- m_aPoints {
-  1750 0 600 1750 0 1100
- }
- m_sLabel "LoA"
- m_Color 0.051 0.302 0.8 1
- m_fWidth 3
 }
