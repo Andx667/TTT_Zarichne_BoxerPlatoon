@@ -85,7 +85,8 @@ und hält die Höhe an der LoA gegen den sowjetischen Gegenangriff.
 | Boxer (GMW) | 40 mm GMW | 2 | Ausgangsraum |
 
 - Kein Ersatz.
-- Vorgesehene Zuordnung: Boxer 1 (M2) Bravo-1, Boxer 2 (M2) Bravo-2, Boxer 3 (GMW) Bravo-3, Boxer 4 (GMW) Bravo. Jeder Boxer wird von der zugehörigen Besatzung gefahren: Bravo-1-Auf, Bravo-2-Auf, Bravo-3-Auf bzw. Bravo-Auf.
+- Zuordnung: Boxer 0 (M2) Bravo, Boxer 1 (GMW) Bravo-1, Boxer 2 (M2) Bravo-2, Boxer 3 (GMW) Bravo-3. Jeder Boxer wird von der zugehörigen Besatzung gefahren: Bravo-Auf, Bravo-1-Auf, Bravo-2-Auf bzw. Bravo-3-Auf.
+- Aufstellung im Ausgangsraum: die Boxer von Nord nach Süd in der Reihenfolge 0 bis 3, Front nach Westen. Jede Gruppe steht hinter ihrem Boxer: Führer in der Mitte, dahinter sein Trupp; links von ihm der Stellvertreter mit dem Rest der Gruppe; rechts von ihm die Besatzung.
 
 ### Material
 
@@ -105,11 +106,11 @@ Kein weiterer Nachschub im Einsatz. *[MB: Mengen je Boxer prüfen und eintragen]
 
 | Funkkreis | Frequenz | Führt | Teilnehmer | Hören mit |
 | --- | --- | --- | --- | --- |
-| Zugkanal | 40.0 MHz | ZF | ZTF, GF 1–3, Funker | stv. GF 1–3, Kommandanten 1–4 |
+| Zugkanal | 40.0 MHz | ZF | ZTF, GF 1–3, Funker | stv. GF 1–3, Kommandanten 0–3 |
 | Bravo-1 | 41.0 MHz | GF 1 | stv. GF 1, Kommandant 1 | |
 | Bravo-2 | 42.0 MHz | GF 2 | stv. GF 2, Kommandant 2 | |
 | Bravo-3 | 43.0 MHz | GF 3 | stv. GF 3, Kommandant 3 | |
-| Bravo | 44.0 MHz | ZF | ZTF, Funker, Kommandant 4 | |
+| Bravo | 44.0 MHz | ZF | ZTF, Funker, Kommandant 0 | |
 
 Belegung der beiden Kanäle je Funkgerät:
 
@@ -121,9 +122,9 @@ Belegung der beiden Kanäle je Funkgerät:
 | Gruppenführer 1–3 | PRC-163 | Zugkanal 40.0 | eigene Gruppe 41.0 / 42.0 / 43.0 |
 | stv. Gruppenführer 1–3 | PRC-163 | Zugkanal 40.0 (mithören) | eigene Gruppe 41.0 / 42.0 / 43.0 |
 | Kommandant 1–3 | PRC-163 | eigene Gruppe 41.0 / 42.0 / 43.0 | Zugkanal 40.0 (mithören) |
-| Kommandant 4 | PRC-163 | Bravo 44.0 | Zugkanal 40.0 (mithören) |
+| Kommandant 0 | PRC-163 | Bravo 44.0 | Zugkanal 40.0 (mithören) |
 
-- Die Gruppenführer führen ihre Gruppe einschließlich Boxer und Besatzung auf dem Gruppenkanal. Bravo fährt auf Boxer 4 und führt Bravo-Auf auf dem Kanal Bravo (44.0).
+- Die Gruppenführer führen ihre Gruppe einschließlich Boxer und Besatzung auf dem Gruppenkanal. Bravo fährt auf Boxer 0 und führt Bravo-Auf auf dem Kanal Bravo (44.0).
 - Ein Kampfkanal für gemeinsam kämpfende Gruppen wird bei Bedarf vom ZF befohlen.
 - PRC-163: 32–68 MHz, PRC-77: 30–76 MHz, jeweils in 200-kHz-Schritten.
 - Schützen und Fahrer haben kein Funkgerät und werden mit Stimme geführt.
