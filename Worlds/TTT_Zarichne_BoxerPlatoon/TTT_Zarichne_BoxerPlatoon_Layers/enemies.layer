@@ -21,6 +21,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{5BEA04939D148B1D}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{99594FFF8CB95E79}" {
+          m_aLayerName {
+           "Obj1_FireTeam_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_eCombatMovementType INDIVIDUAL
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 20
         }
        }
        coords 9.09 -5.3 -17
@@ -29,6 +41,18 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{9328FE7DD0019E60}Prefabs/Groups/INDFOR/Group_FIA_Team_LAT.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{B03DE724163208E7}" {
+          m_aLayerName {
+           "Obj1_LAT_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_eCombatMovementType INDIVIDUAL
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 20
         }
        }
        coords 28.09 -4.2 -31
@@ -37,18 +61,158 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{25632F55CE20A04E}" {
+          m_aLayerName {
+           "Obj1_MG_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_eCombatMovementType INDIVIDUAL
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 20
         }
        }
-       coords 24.09 -3.7 -49
+       coords 26.09 -4.4 -49
       }
       Obj1_Sentry {
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{67B666F0A221F5C1}" {
+          m_aLayerName {
+           "Obj1_Sentry_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_eCombatMovementType INDIVIDUAL
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 20
         }
        }
        coords 34.09 -4.3 1
       }
+     }
+    }
+   }
+   GenericEntity Obj1_FireTeam_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords 9.09 -5.3 -17
+    {
+     GenericEntity Obj1_FireTeam_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{8D5044BD43035B5A}" {
+         m_fCompletionRadius 18
+         m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
+         m_fHoldingTime -1
+         m_bFastInit 1
+         m_bClearDefaultDefendPresets 1
+         m_aDefendPresets {
+          SCR_DefendWaypointPreset "{8D4180F7B7FB1F16}" {
+           m_sName "Trench"
+           m_bUseTurrets 0
+           m_fFractionOfSA 1
+           m_aTagsForSearch {
+            "TTT_Obj1_FireTeam"
+           }
+          }
+         }
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   GenericEntity Obj1_LAT_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords 28.09 -4.2 -31
+    {
+     GenericEntity Obj1_LAT_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{A65E7463F555D2E1}" {
+         m_fCompletionRadius 18
+         m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
+         m_fHoldingTime -1
+         m_bFastInit 1
+         m_bClearDefaultDefendPresets 1
+         m_aDefendPresets {
+          SCR_DefendWaypointPreset "{DF249F849075227F}" {
+           m_sName "Trench"
+           m_bUseTurrets 0
+           m_fFractionOfSA 1
+           m_aTagsForSearch {
+            "TTT_Obj1_LAT"
+           }
+          }
+         }
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   GenericEntity Obj1_MG_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords 26.09 -4.4 -49
+    {
+     GenericEntity Obj1_MG_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{F3B2F1165C911877}" {
+         m_fCompletionRadius 18
+         m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
+         m_fHoldingTime -1
+         m_bFastInit 1
+         m_bClearDefaultDefendPresets 1
+         m_aDefendPresets {
+          SCR_DefendWaypointPreset "{4A40E5CFA9947BA8}" {
+           m_sName "Trench"
+           m_bUseTurrets 0
+           m_fFractionOfSA 1
+           m_aTagsForSearch {
+            "TTT_Obj1_MG"
+           }
+          }
+         }
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   GenericEntity Obj1_Sentry_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords 34.09 -4.3 1
+    {
+     GenericEntity Obj1_Sentry_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{5E29B1481602CA62}" {
+         m_fCompletionRadius 18
+         m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
+         m_fHoldingTime -1
+         m_bFastInit 1
+         m_bClearDefaultDefendPresets 1
+         m_aDefendPresets {
+          SCR_DefendWaypointPreset "{76040F0DB5E8BBF1}" {
+           m_sName "Trench"
+           m_bUseTurrets 0
+           m_fFractionOfSA 1
+           m_aTagsForSearch {
+            "TTT_Obj1_Sentry"
+           }
+          }
+         }
+        }
+       }
+      }
+      coords 0 0 0
      }
     }
    }
@@ -114,9 +278,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{9383E8DCD9661A51}" {
            m_aLayerName {
-            "Obj2_WP_House60"
+            "Obj2_WP_House60_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords 0.9 1.15 2.87
@@ -127,9 +299,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{47678753448BE04E}" {
            m_aLayerName {
-            "Obj2_WP_House60"
+            "Obj2_WP_House60_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords 0.4 1.15 3.77
@@ -140,9 +320,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{C964FB0708BAE0B6}" {
            m_aLayerName {
-            "Obj2_WP_House97"
+            "Obj2_WP_House97_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords 18.9 1.25 -28.13
@@ -153,9 +341,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{E99FD26049A89E37}" {
            m_aLayerName {
-            "Obj2_WP_House54"
+            "Obj2_WP_House54_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords 38.6 2.15 34.87
@@ -166,9 +362,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{2CC26054775FBA2C}Prefabs/Groups/INDFOR/Group_FIA_Team_AT.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{A889D7A67257D17D}" {
            m_aLayerName {
-            "Obj2_WP_House95"
+            "Obj2_WP_House95_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords 50.9 1.85 9.57
@@ -179,9 +383,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{6307F42403E9B8A4}Prefabs/Groups/INDFOR/Group_FIA_SharpshooterTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{FC73FBEB77B49860}" {
            m_aLayerName {
-            "Obj2_WP_House107"
+            "Obj2_WP_House107_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords -53.1 1.15 -11.53
@@ -192,9 +404,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{2686F57DB0100019}" {
            m_aLayerName {
-            "Obj2_WP_Barn103"
+            "Obj2_WP_Barn103_Defend"
            }
           }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_eCombatBehaviorType URBAN
+          m_eCombatMovementType INDIVIDUAL
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 8
          }
         }
         coords -10.7 1.15 -11.13
@@ -365,6 +585,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{5575AF1DEC0A4839}" {
+          m_aLayerName {
+           "Obj3_MG_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 12
         }
        }
        coords -46.46 -0.12 -9.06
@@ -373,6 +604,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{5BEA04939D148B1D}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{11A248ADD3DC6979}" {
+          m_aLayerName {
+           "Obj3_FireTeam_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 12
         }
        }
        coords -41.46 -2.09 7.94
@@ -381,10 +623,72 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{2CC26054775FBA2C}Prefabs/Groups/INDFOR/Group_FIA_Team_AT.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{47D7CF09EEC62456}" {
+          m_aLayerName {
+           "Obj3_AT_WP_Defend"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType ALWAYS
+         m_bInvestigate 0
+         m_iCombatInCoverDynamicCoverSearchChance 20
+         m_bHoldPosition 1
+         m_iHoldPositionRadius 12
         }
        }
        coords -51.46 -0.71 -22.06
       }
+     }
+    }
+   }
+   GenericEntity Obj3_MG_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords -46.46 -0.12 -9.06
+    {
+     GenericEntity Obj3_MG_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{E153A45C1262A4A2}" {
+         m_fCompletionRadius 15
+         m_sWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
+         m_fHoldingTime -1
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   GenericEntity Obj3_FireTeam_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords -41.46 -2.09 7.94
+    {
+     GenericEntity Obj3_FireTeam_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{C80B887712D0BF6B}" {
+         m_fCompletionRadius 15
+         m_sWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
+         m_fHoldingTime -1
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   GenericEntity Obj3_AT_WP : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords -51.46 -0.71 -22.06
+    {
+     GenericEntity Obj3_AT_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{F9422A6B2408CC2B}" {
+         m_fCompletionRadius 15
+         m_sWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
+         m_fHoldingTime -1
+        }
+       }
+      }
+      coords 0 0 0
      }
     }
    }
@@ -449,6 +753,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{CE41AF625D05D0F0}Prefabs/Groups/INDFOR/Group_FIA_RifleSquad.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{5E83AE47863DD77C}" {
+           m_aLayerName {
+            "Obj4_Squad_WP_Defend"
+           }
+          }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 15
          }
         }
         coords -12.96 -0.81 -15.57
@@ -457,6 +772,17 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{D711CA5B8B4406D5}" {
+           m_aLayerName {
+            "Obj4_MG_WP_Defend"
+           }
+          }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 12
          }
         }
         coords 12.04 -2.81 -5.57
@@ -465,10 +791,72 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         components {
          SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{6307F42403E9B8A4}Prefabs/Groups/INDFOR/Group_FIA_SharpshooterTeam.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{AC9C80D9ACCC2127}" {
+           m_aLayerName {
+            "Obj4_Sharpshooter_WP_Defend"
+           }
+          }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType ALWAYS
+          m_bInvestigate 0
+          m_iCombatInCoverDynamicCoverSearchChance 20
+          m_bHoldPosition 1
+          m_iHoldPositionRadius 12
          }
         }
         coords -27.96 0.19 -45.57
        }
+      }
+     }
+    }
+    Obj4_Squad_WP {
+     coords -12.96 -0.81 -15.57
+     {
+      GenericEntity Obj4_Squad_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{4289F97C65F429A2}" {
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
+          m_fHoldingTime -1
+         }
+        }
+       }
+       coords 0 0 0
+      }
+     }
+    }
+    Obj4_MG_WP {
+     coords 12.04 -2.81 -5.57
+     {
+      GenericEntity Obj4_MG_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{5204FF21B254A230}" {
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
+          m_fHoldingTime -1
+         }
+        }
+       }
+       coords 0 0 0
+      }
+     }
+    }
+    Obj4_Sharpshooter_WP {
+     coords -27.96 0.19 -45.57
+     {
+      GenericEntity Obj4_Sharpshooter_WP_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{404E508DF03DF34D}" {
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{A70634B518C5C3B8}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small.et"
+          m_fHoldingTime -1
+         }
+        }
+       }
+       coords 0 0 0
       }
      }
     }
@@ -591,6 +979,25 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
   }
   coords 1320 12.81 850
   {
+   GenericEntity CA_BTR_GetIn : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    coords -4 -2 72
+    {
+     GenericEntity CA_WP_BTR_GetIn : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+      components {
+       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+        m_Waypoint SCR_ScenarioFrameworkWaypointGetInNearest "{AFFD7D0E45F292F1}" {
+         m_fCompletionRadius 30
+         m_sWaypointPrefab "{B049D4C74FBC0C4D}Prefabs/AI/Waypoints/AIWaypoint_GetInNearest.et"
+         m_bDriverAllowed 1
+         m_bGunnerAllowed 1
+         m_bCargoAllowed 1
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
    GenericEntity CA_USSR : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
     components {
      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
@@ -600,16 +1007,47 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     }
     coords 0 0 0
     {
+     GenericEntity CA_BTR : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
+      components {
+       SCR_ScenarioFrameworkSlotBase "{5A22E1D67E712EC8}" {
+        m_sObjectToSpawn "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et"
+       }
+      }
+      coords -4 -2 72
+      angles 0 65 0
+     }
      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+      CA_BTR_Crew {
+       components {
+        SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+         m_sObjectToSpawn "{657590C1EC9E27D3}Prefabs/Groups/OPFOR/Group_USSR_LightFireTeam.et"
+         m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{F8EC588A86DB2525}" {
+          m_aLayerName {
+           "CA_WP_BTR_GetIn" "CA_WP_Obj4"
+          }
+         }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType NEVER
+         m_eCombatMode RED
+         m_eCombatBehaviorType OFFENSIVE
+         m_bForceStayInVehicle 1
+        }
+       }
+       coords -4 -2 62
+      }
       CA_Squad1 {
        components {
         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
          m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{23A06B52357D63E1}" {
           m_aLayerName {
-           "CA_Waypoints"
+           "CA_WP_Obj4"
           }
          }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType NEVER
+         m_eCombatMode RED
+         m_eCombatBehaviorType OFFENSIVE
         }
        }
        coords -20 0 0
@@ -620,9 +1058,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{99211AB4875CA35F}" {
           m_aLayerName {
-           "CA_Waypoints"
+           "CA_WP_Obj4"
           }
          }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType NEVER
+         m_eCombatMode RED
+         m_eCombatBehaviorType OFFENSIVE
         }
        }
        coords 0 -1.81 50
@@ -633,9 +1075,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{96BAB56E6558788E}Prefabs/Groups/OPFOR/Group_USSR_Team_AT.et"
          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{EDD2CE50250C727B}" {
           m_aLayerName {
-           "CA_Waypoints"
+           "CA_WP_Obj4"
           }
          }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType NEVER
+         m_eCombatMode RED
+         m_eCombatBehaviorType OFFENSIVE
         }
        }
        coords -10 1.81 -50
@@ -646,9 +1092,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{A2F75E45C66B1C0A}Prefabs/Groups/OPFOR/Group_USSR_MachineGunTeam.et"
          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{66247C650A0AD26C}" {
           m_aLayerName {
-           "CA_Waypoints"
+           "CA_WP_Obj4"
           }
          }
+         m_bConfigFilesSettingsOverrideExclude 1
+         m_eReturnToPositionOriginType NEVER
+         m_eCombatMode RED
+         m_eCombatBehaviorType OFFENSIVE
         }
        }
        coords 20 -0.72 10
@@ -658,4 +1108,225 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    }
   }
  }
+}
+GenericEntity TTT_Obj1_Post_FireTeam_1 {
+ components {
+  SCR_AISmartActionSentinelComponent "{12FD0F61DE7F0240}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_FireTeam"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3106 11.09 1193
+}
+GenericEntity TTT_Obj1_Post_FireTeam_2 {
+ components {
+  SCR_AISmartActionSentinelComponent "{E7CD8D1D3F10DEEB}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_FireTeam"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3106 11.06 1188
+}
+GenericEntity TTT_Obj1_Post_FireTeam_3 {
+ components {
+  SCR_AISmartActionSentinelComponent "{EA720BDFDCF8964D}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_FireTeam"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3095 10.95 1176
+}
+GenericEntity TTT_Obj1_Post_FireTeam_4 {
+ components {
+  SCR_AISmartActionSentinelComponent "{E0EE0B36E7F85F59}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_FireTeam"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3114 11.62 1171
+}
+GenericEntity TTT_Obj1_Post_FireTeam_5 {
+ components {
+  SCR_AISmartActionSentinelComponent "{642686CECF723A1F}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_FireTeam"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3100 11.06 1178
+}
+GenericEntity TTT_Obj1_Post_FireTeam_6 {
+ components {
+  SCR_AISmartActionSentinelComponent "{6A99CF1284F6F48D}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_FireTeam"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3110 11.41 1174
+}
+GenericEntity TTT_Obj1_Post_LAT_1 {
+ components {
+  SCR_AISmartActionSentinelComponent "{5A689F85040C7D53}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_LAT"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3124 12.20 1153
+}
+GenericEntity TTT_Obj1_Post_LAT_2 {
+ components {
+  SCR_AISmartActionSentinelComponent "{8FACFC6D41818A35}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_LAT"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3134 12.97 1168
+}
+GenericEntity TTT_Obj1_Post_LAT_3 {
+ components {
+  SCR_AISmartActionSentinelComponent "{A42890F0C43C444B}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_LAT"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3137 13.20 1174
+}
+GenericEntity TTT_Obj1_Post_LAT_4 {
+ components {
+  SCR_AISmartActionSentinelComponent "{E82CE9551671C7BB}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_LAT"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3130 12.66 1164
+}
+GenericEntity TTT_Obj1_Post_LAT_5 {
+ components {
+  SCR_AISmartActionSentinelComponent "{F7EBEBDD4D9B7748}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_LAT"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3119 11.94 1167
+}
+GenericEntity TTT_Obj1_Post_MG_1 {
+ components {
+  SCR_AISmartActionSentinelComponent "{E43ECE4E6126CC8E}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_MG"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3124 12.09 1142
+}
+GenericEntity TTT_Obj1_Post_MG_2 {
+ components {
+  SCR_AISmartActionSentinelComponent "{5C133756755A137D}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_MG"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3124 12.14 1147
+}
+GenericEntity TTT_Obj1_Post_MG_3 {
+ components {
+  SCR_AISmartActionSentinelComponent "{09377BEFFA7DFB1B}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_MG"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3126 12.31 1158
+}
+GenericEntity TTT_Obj1_Post_Sentry_1 {
+ components {
+  SCR_AISmartActionSentinelComponent "{1461B0145C1034CF}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_Sentry"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3130 12.09 1198
+}
+GenericEntity TTT_Obj1_Post_Sentry_2 {
+ components {
+  SCR_AISmartActionSentinelComponent "{C4D28D0B2106A2B8}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_Sentry"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3136 12.75 1188
+}
+GenericEntity TTT_Obj1_Post_Sentry_3 {
+ components {
+  SCR_AISmartActionSentinelComponent "{EF99310216CF2C93}" {
+   AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+   Tags {
+    "TTT_Obj1_Sentry"
+   }
+   m_vLookPosition 25 1.5 0
+   m_fLookDirectionRange 120
+  }
+ }
+ coords 3138 13.06 1182
 }

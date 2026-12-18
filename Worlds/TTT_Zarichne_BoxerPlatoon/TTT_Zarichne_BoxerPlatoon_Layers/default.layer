@@ -1,4 +1,12 @@
 SCR_AIWorld : "{66048E60E9D7AB77}Prefabs/AI/SCR_AIWorld_Zarichne.et" {
+ components {
+  SCR_AISettingsComponent "{512CCCD0856CB4B9}" {
+   m_bUseConfigFiles 0
+   m_bGlobalUseConfigFiles 0
+   m_iKillUnconsciousChance 0
+   m_iSuppressRocketLauncherAmmoThreshold 4
+  }
+ }
  coords 4540 18.8 1400
 }
 SCR_BaseGameMode TTT_GameMode : "{CB99F1B96052F86B}Prefabs/MP/Modes/TTT_LOB_GameMode.et" {
