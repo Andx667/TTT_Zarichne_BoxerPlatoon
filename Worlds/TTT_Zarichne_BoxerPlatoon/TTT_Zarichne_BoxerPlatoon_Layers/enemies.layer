@@ -56,7 +56,7 @@ GenericEntity Area_Obj1 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
      m_sTaskTitle "Obj 1 - Stellungen"
      m_sTaskDescription "Nehmt die Grabenstellungen am Ostrand von Torske."
      m_aTriggerActionsOnFinish {
-      SCR_ScenarioFrameworkActionSpawnObjects "{DE560AF8D6E28B82}" {
+      SCR_ScenarioFrameworkActionSpawnObjects "{03B030AA62A29288}" {
        m_aNameOfObjectsToSpawnOnActivation {
         "Obj2_Task"
        }
@@ -103,37 +103,198 @@ GenericEntity Area_Obj2 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
    }
    coords 0 0 0
    {
-    GenericEntity Obj2_Squad : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-     components {
-      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-       m_sObjectToSpawn "{CE41AF625D05D0F0}Prefabs/Groups/INDFOR/Group_FIA_RifleSquad.et"
-      }
-     }
-     coords -7.1 1.14 3.77
-    }
-    GenericEntity Obj2_FireTeam : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
-     components {
-      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
-       m_sObjectToSpawn "{5BEA04939D148B1D}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et"
-      }
-     }
-     coords -22.1 1.14 -8.23
-    }
     GenericEntity Obj2_MG : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
        m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{9383E8DCD9661A51}" {
+        m_aLayerName {
+         "Obj2_WP_House60"
+        }
+       }
       }
      }
-     coords 14.9 1.14 -13.23
+     coords 0.9 1.15 2.87
+    }
+    GenericEntity Obj2_Sentry1 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{47678753448BE04E}" {
+        m_aLayerName {
+         "Obj2_WP_House60"
+        }
+       }
+      }
+     }
+     coords 0.4 1.15 3.77
+    }
+    GenericEntity Obj2_Sentry2 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{C964FB0708BAE0B6}" {
+        m_aLayerName {
+         "Obj2_WP_House97"
+        }
+       }
+      }
+     }
+     coords 18.9 1.25 -28.13
+    }
+    GenericEntity Obj2_MG2 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{E99FD26049A89E37}" {
+        m_aLayerName {
+         "Obj2_WP_House54"
+        }
+       }
+      }
+     }
+     coords 38.6 2.15 34.87
     }
     GenericEntity Obj2_AT : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
        m_sObjectToSpawn "{2CC26054775FBA2C}Prefabs/Groups/INDFOR/Group_FIA_Team_AT.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{A889D7A67257D17D}" {
+        m_aLayerName {
+         "Obj2_WP_House95"
+        }
+       }
       }
      }
-     coords 37.9 1.77 23.77
+     coords 50.9 1.85 9.57
+    }
+    GenericEntity Obj2_Sharpshooter : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sObjectToSpawn "{6307F42403E9B8A4}Prefabs/Groups/INDFOR/Group_FIA_SharpshooterTeam.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{FC73FBEB77B49860}" {
+        m_aLayerName {
+         "Obj2_WP_House107"
+        }
+       }
+      }
+     }
+     coords -53.1 1.15 -11.53
+    }
+    GenericEntity Obj2_Sentry3 : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+     components {
+      SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+       m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{2686F57DB0100019}" {
+        m_aLayerName {
+         "Obj2_WP_Barn103"
+        }
+       }
+      }
+     }
+     coords -10.7 1.15 -11.13
+    }
+   }
+  }
+  GenericEntity Obj2_WP_House60 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords 5 1.57 9.27
+   {
+    GenericEntity Obj2_WP_House60_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+     components {
+      SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{E761D735414F9615}" {
+        m_fCompletionRadius 10
+        m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+        m_fHoldingTime -1
+       }
+      }
+     }
+     coords 0 0 0
+    }
+   }
+  }
+  GenericEntity Obj2_WP_House97 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords 22.1 1.43 -21.73
+   {
+    GenericEntity Obj2_WP_House97_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+     components {
+      SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{7C0B27BB6366F6F5}" {
+        m_fCompletionRadius 10
+        m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+        m_fHoldingTime -1
+       }
+      }
+     }
+     coords 0 0 0
+    }
+   }
+  }
+  GenericEntity Obj2_WP_House54 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords 46 2.35 34.47
+   {
+    GenericEntity Obj2_WP_House54_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+     components {
+      SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{69D5822BE3B8F044}" {
+        m_fCompletionRadius 10
+        m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+        m_fHoldingTime -1
+       }
+      }
+     }
+     coords 0 0 0
+    }
+   }
+  }
+  GenericEntity Obj2_WP_House95 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords 60.3 2.39 5.27
+   {
+    GenericEntity Obj2_WP_House95_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+     components {
+      SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{3338649AC37832BF}" {
+        m_fCompletionRadius 10
+        m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+        m_fHoldingTime -1
+       }
+      }
+     }
+     coords 0 0 0
+    }
+   }
+  }
+  GenericEntity Obj2_WP_House107 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords -48.3 2.29 -11.13
+   {
+    GenericEntity Obj2_WP_House107_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+     components {
+      SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{88D32C5BD10C07FC}" {
+        m_fCompletionRadius 10
+        m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+        m_fHoldingTime -1
+       }
+      }
+     }
+     coords 0 0 0
+    }
+   }
+  }
+  GenericEntity Obj2_WP_Barn103 : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+   coords -7.4 1.14 -6.73
+   {
+    GenericEntity Obj2_WP_Barn103_Defend : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+     components {
+      SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{208C15610455AF58}" {
+        m_fCompletionRadius 10
+        m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+        m_fHoldingTime -1
+       }
+      }
+     }
+     coords 0 0 0
     }
    }
   }
@@ -145,7 +306,7 @@ GenericEntity Area_Obj2 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
      m_sTaskTitle "Obj 2 - Torske"
      m_sTaskDescription "Kaempft euch durch Torske und saeubert den Ortskern."
      m_aTriggerActionsOnFinish {
-      SCR_ScenarioFrameworkActionSpawnObjects "{7F5C8CCA424117DB}" {
+      SCR_ScenarioFrameworkActionSpawnObjects "{4C66F6E5490FFE65}" {
        m_aNameOfObjectsToSpawnOnActivation {
         "Obj3_Task"
        }
@@ -226,7 +387,7 @@ GenericEntity Area_Obj3 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
      m_sTaskTitle "Obj 3 - Bruecke"
      m_sTaskDescription "Nehmt die Bruecke und den Brueckenkopf am Westufer."
      m_aTriggerActionsOnFinish {
-      SCR_ScenarioFrameworkActionSpawnObjects "{62C0188EB5C735FC}" {
+      SCR_ScenarioFrameworkActionSpawnObjects "{F8B96CC62CFEC6D7}" {
        m_aNameOfObjectsToSpawnOnActivation {
         "Obj4_Task"
        }
@@ -307,7 +468,7 @@ GenericEntity Area_Obj4 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
      m_sTaskTitle "Obj 4 - Hoehe"
      m_sTaskDescription "Nehmt die Hoehe westlich des Flusses an der LoA."
      m_aTriggerActionsOnFinish {
-      SCR_ScenarioFrameworkActionSpawnObjects "{715DD360C748CAEF}" {
+      SCR_ScenarioFrameworkActionSpawnObjects "{E04393E3F782BD8D}" {
        m_aNameOfObjectsToSpawnOnActivation {
         "Obj4_Defend"
        }
@@ -347,10 +508,10 @@ GenericEntity Area_Obj4 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
      m_sCountdownTitleText "HOEHE HALTEN"
      m_fDefendTime 600
      m_aFactionSettings {
-      SCR_ScenarioFrameworkTaskDefendAttackingFaction "{AAA56B49C553A879}" {
+      SCR_ScenarioFrameworkTaskDefendAttackingFaction "{679789A24CDF5A2A}" {
        m_sFactionKey "USSR"
       }
-      SCR_ScenarioFrameworkTaskDefendDefendingFaction "{752EBDBDD84C228C}" {
+      SCR_ScenarioFrameworkTaskDefendDefendingFaction "{76AC96364300B579}" {
        m_sFactionKey "TTT_BW"
       }
      }
@@ -369,7 +530,7 @@ GenericEntity Area_Obj4 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
        components {
         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
          m_aPlugins {
-          SCR_ScenarioFrameworkPluginTrigger "{E810B18F5B8CB83B}" {
+          SCR_ScenarioFrameworkPluginTrigger "{CF5DC056C433F68C}" {
            m_fAreaRadius 120
            m_eActivationPresence ANY_CHARACTER
           }
@@ -396,7 +557,7 @@ GenericEntity Area_Obj4 : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/C
     GenericEntity CA_WP_Obj4 : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
      components {
       SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-       m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{0C58ACC226581EB1}" {
+       m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{514A708A96710E38}" {
         m_fCompletionRadius 60
         m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
        }
@@ -430,7 +591,7 @@ GenericEntity Area_CA : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Com
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
        m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
-       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{81CC110AF2ADFC89}" {
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{23A06B52357D63E1}" {
         m_aLayerName {
          "CA_Waypoints"
         }
@@ -443,7 +604,7 @@ GenericEntity Area_CA : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Com
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
        m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
-       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{8384F9FD08A09E8C}" {
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{99211AB4875CA35F}" {
         m_aLayerName {
          "CA_Waypoints"
         }
@@ -456,7 +617,7 @@ GenericEntity Area_CA : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Com
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
        m_sObjectToSpawn "{96BAB56E6558788E}Prefabs/Groups/OPFOR/Group_USSR_Team_AT.et"
-       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{782495490191271F}" {
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{EDD2CE50250C727B}" {
         m_aLayerName {
          "CA_Waypoints"
         }
@@ -469,7 +630,7 @@ GenericEntity Area_CA : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Com
      components {
       SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
        m_sObjectToSpawn "{A2F75E45C66B1C0A}Prefabs/Groups/OPFOR/Group_USSR_MachineGunTeam.et"
-       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{9586B178DB9CF673}" {
+       m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{66247C650A0AD26C}" {
         m_aLayerName {
          "CA_Waypoints"
         }
