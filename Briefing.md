@@ -35,7 +35,11 @@ Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festges
 - Der übergeordnete Truppenteil will den Flussübergang bei Torske öffnen, um Kräfte nach Westen nachzuführen. Dafür braucht er die Brücke und die beherrschende Höhe westlich davon in eigener Hand.
 - Der OPL steht ein Boxer-Zug zur Verfügung: Zugtrupp (Bravo), drei Boxer-Gruppen (Bravo-1 bis Bravo-3) und vier Besatzungen (Bravo-Auf, Bravo-1-Auf bis Bravo-3-Auf) mit 2x Boxer (M2) und 2x Boxer (GMW).
 - Ausgangsraum: ostwärts Torske, Gitter 449 139.
-- Gefechtsstreifen siehe Lagekarte: BHL bei Rechtswert 365, LoA bei Rechtswert 175. Nach Norden und Süden ist der Streifen durch schwarze Linien begrenzt.
+- Gefechtsstreifen siehe Lagekarte:
+  - BHL: von der Straßengabel bei 427 179 nach Süden über 419 134 zur Wegegabel bei 404 120, dann den Weg entlang bis 389 112.
+  - Nordgrenze: Straße nach Westen über 413 170 und 328 165 bis 249 171, über den Fluss nach 224 154, dann Straße nach Westen bis zur Kreuzung bei 165 143.
+  - Südgrenze: von 389 112 die Straße nach Westen bis Torske (287 087), dann über 261 075 und den Fluss nach Westen bis 166 069.
+  - LoA: die Nord-Süd-Straße westlich der Höhe, von 165 143 nach Süden bis 166 069.
 - Keine weiteren verbündeten Kräfte im Einsatzraum.
 
 ### Zivile Lage
