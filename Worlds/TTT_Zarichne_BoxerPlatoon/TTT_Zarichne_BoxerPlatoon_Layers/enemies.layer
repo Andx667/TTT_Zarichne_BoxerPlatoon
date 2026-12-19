@@ -539,6 +539,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        SCR_ScenarioFrameworkActionSpawnObjects "{03B030AA62A29288}" {
         m_aNameOfObjectsToSpawnOnActivation {
          "Obj2_Task"
+         "Obj2_CA_Alarm"
         }
        }
       }
@@ -866,6 +867,46 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            "SCR_ChimeraCharacter"
           }
           m_sActivatedByThisFaction "TTT_BW"
+         }
+        }
+       }
+      }
+      coords 0 0 0
+     }
+    }
+   }
+   GenericEntity Obj2_CA_Alarm : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    components {
+     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+      m_eActivationType ON_TRIGGER_ACTIVATION
+     }
+    }
+    coords 0 1.14 0
+    {
+     GenericEntity Obj2_CA_Trigger : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
+      components {
+       SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+        m_aPlugins {
+         SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+          m_fAreaRadius 90
+          m_eActivationPresence ANY_CHARACTER
+          m_aCustomTriggerConditions {
+           SCR_CustomTriggerConditionsFactionControl "{6B1E2F9A3C7D4E05}" {
+            m_aControlFactionKeys {
+             "TTT_BW"
+            }
+            m_eComparisonOperator GREATER_THEN
+            m_fControlRatio 0.4
+           }
+          }
+          m_bOnce 1
+          m_aFinishedActions {
+           SCR_ScenarioFrameworkActionSpawnObjects "{7C2A4D8E1F3B5A16}" {
+            m_aNameOfObjectsToSpawnOnActivation {
+             "Obj2_CA"
+            }
+           }
+          }
          }
         }
        }
@@ -1478,6 +1519,110 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
         }
        }
        coords 0 0 0
+      }
+     }
+    }
+   }
+  }
+ }
+ Area_Obj2_CA {
+  components {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
+    m_bShowDebugShapesInWorkbench 1
+    m_bExcludeFromDynamicDespawn 1
+   }
+  }
+  coords 2330 7.31 950
+  {
+   $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
+    Obj2_CA_WP {
+     coords 0 0 0
+     {
+      GenericEntity Obj2_CA_WP_BridgeWest : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointMove "{8D3F1A6C2B9E4F27}" {
+          m_fCompletionRadius 10
+          m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+       }
+       coords 122 -0.71 -4
+      }
+      GenericEntity Obj2_CA_WP_BridgeEast : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointMove "{9E4A2B7D3CAF5038}" {
+          m_fCompletionRadius 10
+          m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+         }
+        }
+       }
+       coords 202 -0.71 5
+      }
+      GenericEntity Obj2_CA_WP_Village : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{AF5B3C8E4DB06149}" {
+          m_fCompletionRadius 60
+          m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+         }
+        }
+       }
+       coords 377 -0.72 158
+      }
+     }
+    }
+    Obj2_CA {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_sFactionKey "FIA"
+       m_eActivationType ON_TRIGGER_ACTIVATION
+      }
+     }
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
+       Obj2_CA_FireTeam {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sObjectToSpawn "{5BEA04939D148B1D}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{B06C4D9F5EC17250}" {
+           m_aLayerName {
+            "Obj2_CA_WP_BridgeWest"
+            "Obj2_CA_WP_BridgeEast"
+            "Obj2_CA_WP_Village"
+           }
+          }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType NEVER
+          m_eCombatMode RED
+          m_eCombatBehaviorType OFFENSIVE
+         }
+        }
+        coords 0 0 0
+        angles 0 90 0
+       }
+       Obj2_CA_MG {
+        components {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
+          m_sObjectToSpawn "{22F33D3EC8F281AB}Prefabs/Groups/INDFOR/Group_FIA_MachineGunTeam.et"
+          m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{C17D5EA06FD28361}" {
+           m_aLayerName {
+            "Obj2_CA_WP_BridgeWest"
+            "Obj2_CA_WP_BridgeEast"
+            "Obj2_CA_WP_Village"
+           }
+          }
+          m_bConfigFilesSettingsOverrideExclude 1
+          m_eReturnToPositionOriginType NEVER
+          m_eCombatMode RED
+          m_eCombatBehaviorType OFFENSIVE
+         }
+        }
+        coords -8 0 6
+        angles 0 90 0
+       }
       }
      }
     }
