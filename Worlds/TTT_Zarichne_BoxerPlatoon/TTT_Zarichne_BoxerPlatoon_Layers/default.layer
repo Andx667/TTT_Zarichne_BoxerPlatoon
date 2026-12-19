@@ -14,7 +14,7 @@ SCR_BaseGameMode TTT_GameMode : "{CB99F1B96052F86B}Prefabs/MP/Modes/TTT_LOB_Game
   SCR_GameModeSFManager "{6B2356590CBD574A}" {
   }
   TTT_LOB_LobbyComponent "{2AFEA38A8F3F9C5A}" {
-   m_sBriefingText "Boxer platoon east of Torske. Cross the BHL, take the trenches on the east edge of Torske, fight through the town to the bridge, take the high ground west of the river and hold it at the LoA against a counter-attack."
+   m_sBriefingText "Boxer platoon east of Torske. Cross the BHL, take the trenches on the east edge of Torske, fight through the town to the bridge, take the high ground west of the river and hold it at the LoA against an expected counter-attack."
    m_iDebriefTime 20
   }
  }
