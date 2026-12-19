@@ -532,6 +532,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj1_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_sTaskTitle "Obj 1 - Stellungen"
       m_sTaskDescription "Nehmt die Grabenstellungen am Ostrand von Torske."
@@ -842,6 +843,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj2_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 2 - Torske"
@@ -1051,6 +1053,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj3_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 3 - Bruecke"
@@ -1236,6 +1239,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj4_Defend : "{775C493CE872C3A5}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDefend.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskDefend "{5C52E161174024CB}" {
+      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 4 - Hoehe halten"
@@ -1291,6 +1295,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj4_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
+      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 4 - Hoehe"
