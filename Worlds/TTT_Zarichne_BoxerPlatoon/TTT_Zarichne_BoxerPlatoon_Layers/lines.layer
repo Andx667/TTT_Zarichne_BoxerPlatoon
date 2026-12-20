@@ -1,6 +1,7 @@
 $grp TTT_ZAR_MapLineEntity {
  TTT_Line_BHL {
   coords 4268.4 10 1790.1
+  m_eType 3
   m_aPoints {
    4268.4 0 1790.1
    4193.3 0 1336.2
@@ -11,12 +12,12 @@ $grp TTT_ZAR_MapLineEntity {
    3904.3 0 1140.0
    3891.8 0 1124.2
   }
-  m_sLabel "BHL"
   m_Color 0.051 0.302 0.8 1
-  m_fWidth 3
+  m_fWidth 2.5
  }
  TTT_Line_South {
   coords 3891.8 10 1124.2
+  m_eType 1
   m_aPoints {
    3891.8 0 1124.2
    3879.3 0 1108.3
@@ -32,10 +33,11 @@ $grp TTT_ZAR_MapLineEntity {
    1658 0 690
   }
   m_Color 0 0 0 1
-  m_fWidth 3
+  m_fWidth 2.5
  }
  TTT_Line_North {
   coords 4268.4 10 1790.1
+  m_eType 1
   m_aPoints {
    4268.4 0 1790.1
    4271.2 0 1790.4
@@ -73,17 +75,17 @@ $grp TTT_ZAR_MapLineEntity {
    1655.2 0 1432.0
   }
   m_Color 0 0 0 1
-  m_fWidth 3
+  m_fWidth 2.5
  }
  TTT_Line_LoA {
   coords 1655.2 10 1432.0
+  m_eType 4
   m_aPoints {
    1655.2 0 1432.0
    1675.4 0 997.9
    1658 0 690
   }
-  m_sLabel "LoA"
   m_Color 0.051 0.302 0.8 1
-  m_fWidth 3
+  m_fWidth 2.5
  }
 }
