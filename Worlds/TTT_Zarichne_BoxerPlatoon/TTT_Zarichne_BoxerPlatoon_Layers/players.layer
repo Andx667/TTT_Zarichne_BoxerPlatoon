@@ -122,20 +122,40 @@ $grp SCR_AIGroup : "{12732CBB91C88C27}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_T
 }
 $grp Vehicle : "{1BEF75DDD16C0C54}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_TTT_BW_Fleck_BoxerSquadM2.et" {
  TTT_Boxer0_M2 {
+  components {
+   SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+    m_bTTT_SHD_Shielded 1
+   }
+  }
   coords 4524.546 17.285 1374.613
   angles -0.897 -89.986 6.241
  }
  TTT_Boxer2_M2 {
+  components {
+   SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+    m_bTTT_SHD_Shielded 1
+   }
+  }
   coords 4523.652 19.521 1314.387
   angles -0.006 -89.945 6.242
  }
 }
 $grp Vehicle : "{8C93A2CCCB7E2CCE}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_TTT_BW_Fleck_BoxerSquadGMW.et" {
  TTT_Boxer1_GMW {
+  components {
+   SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+    m_bTTT_SHD_Shielded 1
+   }
+  }
   coords 4527.291 17.811 1343.415
   angles -0.895 -89.986 0.895
  }
  TTT_Boxer3_GMW {
+  components {
+   SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+    m_bTTT_SHD_Shielded 1
+   }
+  }
   coords 4527.251 21.501 1283.574
   angles -1.793 -90.166 -0.89
  }
