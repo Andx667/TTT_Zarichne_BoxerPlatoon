@@ -138,14 +138,13 @@ Belegung der beiden Kanäle je Funkgerät:
 
 ### Truppstruktur (29 Spieler)
 
-- **Bravo – Zugtrupp (6):** Zugführer, Zugtruppführer, Funker, 2x UAV-Bediener, Schütze
+- **Bravo – Zugtrupp (5):** Zugführer, Zugtruppführer,  UAV-Bediener, Schütze
 - **Bravo-1 bis Bravo-3 – Gruppen (je 7):** Gruppenführer, stv. Gruppenführer (AG40), MG-Schütze (MG5), MG-Hilfsschütze, 2x Panzerfaustschütze, Einsatzersthelfer B
 - **Bravo-Auf – Besatzung (2):** Kommandant, Fahrer
 
 # Zusätzliche Informationen:
 
 - Slotwahl und Missionsende über die TTT-Lobby.
-- Die UAV-Bediener sind im Loadout vorgesehen. *[MB: prüfen, ob Drohnen verfügbar sind]*
 
 # Weitere Details (nur für Slottingtool)
 
