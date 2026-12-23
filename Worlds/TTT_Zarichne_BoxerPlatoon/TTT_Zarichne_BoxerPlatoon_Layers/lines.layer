@@ -18,6 +18,7 @@ $grp TTT_ZAR_MapLineEntity {
  TTT_Line_South {
   coords 3891.8 10 1124.2
   m_eType 1
+  m_sLabel "I"
   m_aPoints {
    3891.8 0 1124.2
    3879.3 0 1108.3
@@ -38,6 +39,7 @@ $grp TTT_ZAR_MapLineEntity {
  TTT_Line_North {
   coords 4268.4 10 1790.1
   m_eType 1
+  m_sLabel "•••"
   m_aPoints {
    4268.4 0 1790.1
    4271.2 0 1790.4

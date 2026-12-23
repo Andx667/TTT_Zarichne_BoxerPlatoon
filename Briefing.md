@@ -4,7 +4,7 @@
 
 ## Lage
 
-Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festgesetzt und sperrt mit dem Ort und der Brücke den Übergang über den Fluss nach Westen. Der eigene Zug ist ostwärts Torske aufgesessen bereitgestellt und soll den Übergang öffnen. Westlich des Flusses stehen sowjetische Kräfte, die einen Verlust der Höhe an der LoA nicht hinnehmen werden.
+Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festgesetzt und sperrt mit dem Ort und der Brücke den Übergang über den Fluss nach Westen. Der eigene Zug ist ostwärts Torske aufgesessen bereitgestellt und soll den Übergang öffnen. Westlich des Flusses stehen russische Kräfte, die einen Verlust der Brücke nicht hinnehmen werden.
 
 <Link zur Lagekarte>
 
@@ -22,9 +22,9 @@ Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festges
 | Höhe westlich des Flusses | 196 084 | ca. 1 verstärkte Gruppe | Handwaffen, 1 MG, Scharfschützentrupp | verteidigt die Kuppe, gute Sicht nach Osten |
 
 - Keine Fahrzeuge, keine Panzer, kein indirektes Feuer aufgeklärt.
-- Die Brücke ist befahrbar. Sprengvorbereitungen sind nicht aufgeklärt.
+- Die Brücke ist nicht befahrbar. Sprengvorbereitungen sind nicht aufgeklärt.
 
-**Sowjetische Armee (USSR), westlich der LoA**
+**Russische Armee, westlich der LoA**
 
 - Ca. 1 Zug abgesessene Infanterie (2 Schützengruppen, 1 Panzerabwehrtrupp, 1 MG-Trupp) im Raum 132 085, etwa 650 m westlich der Höhe.
 - Vermutete Absicht: Gegenangriff auf die Höhe, sobald die FIA sie verloren hat. Angriffsrichtung von Westen.
@@ -37,10 +37,13 @@ Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festges
 - Ausgangsraum: ostwärts Torske, Gitter 449 139.
 - Gefechtsstreifen siehe Lagekarte:
   - BHL: von der Straßengabel bei 427 179 nach Süden über 419 134 zur Wegegabel bei 404 120, dann den Weg entlang bis 389 112.
-  - Nordgrenze: Straße nach Westen über 413 170 und 328 165 bis 249 171, über den Fluss nach 224 154, dann Straße nach Westen bis zur Kreuzung bei 165 143.
-  - Südgrenze: von 389 112 die Straße nach Westen bis Torske (287 087), dann über 261 075 und den Fluss nach Westen bis 166 069.
+  - Nordgrenze (Zuggrenze zu Alpha): Straße nach Westen über 413 170 und 328 165 bis 249 171, über den Fluss nach 224 154, dann Straße nach Westen bis zur Kreuzung bei 165 143.
+  - Südgrenze (Kompaniegrenze): von 389 112 die Straße nach Westen bis Torske (287 087), dann über 261 075 und den Fluss nach Westen bis 166 069.
   - LoA: die Nord-Süd-Straße westlich der Höhe, von 165 143 nach Süden bis 166 069.
-- Keine weiteren verbündeten Kräfte im Einsatzraum.
+- Nachbarn:
+  - Nord: Nachbarzug Alpha derselben Kompanie, nördlich der Nordgrenze. Auftrag: *[MB: eintragen]*
+  - Süd: Nachbarkompanie, südlich der Südgrenze. Auftrag: *[MB: eintragen]*
+- Keine weiteren verbündeten Kräfte im eigenen Gefechtsstreifen.
 
 ### Zivile Lage
 
@@ -49,7 +52,7 @@ Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festges
 ### Gelände & Wetter
 
 - Torske liegt im Flusstal (ca. 6–14 m). Die Grabenlinie am Ostrand liegt leicht erhöht.
-- Die Brücke ist der einzige Übergang im Gefechtsstreifen.
+- Die Brücke und eine direkt danben liegende Furt ist der einzige Übergang im Gefechtsstreifen.
 - Westlich des Flusses steigt das Gelände zur Höhe an (Kuppe ca. 33 m), die den Ort und die Brücke überblickt.
 - Uhrzeit und Wetter: *[MB: eintragen]*
 
@@ -66,13 +69,13 @@ Der Zug greift aus dem Ausgangsraum ostwärts Torske über die BHL an, nimmt nac
 3. **OBJ 3** die Brücke und den Brückenkopf am Westufer (245 095),
 4. **OBJ 4** die Höhe westlich des Flusses (196 084)
 
-und hält die Höhe an der LoA gegen den sowjetischen Gegenangriff.
+und hält die Höhe an der LoA gegen den russischen Gegenangriff.
 
 ## Durchführung
 
-- Die Ziele werden in der Reihenfolge OBJ 1 bis OBJ 4 genommen. Das jeweils nächste Ziel wird erst freigegeben, wenn das vorherige feindfrei ist.
+- Die Ziele werden in der Reihenfolge OBJ 1 bis OBJ 4 genommen. 
 - Die LoA wird nicht überschritten.
-- Nach dem Nehmen von OBJ 4 ist die Höhe **10 Minuten** zu halten. In dieser Zeit greift die USSR von Westen an. Der Auftrag ist erfüllt, wenn die Höhe nach Ablauf der Zeit in eigener Hand ist.
+- Nach dem Nehmen von OBJ 4 ist die Höhe für mindestens **10 Minuten** zu halten.
 - Alles Weitere plant die OPL.
 
 ## Einsatzunterstützung
@@ -144,7 +147,6 @@ Belegung der beiden Kanäle je Funkgerät:
 # Zusätzliche Informationen:
 
 - Slotwahl und Missionsende über die TTT-Lobby.
-- Die Ziele erscheinen nacheinander als Aufgaben. Der Countdown für das Halten der Höhe wird am Bildschirm angezeigt.
 - Die UAV-Bediener sind im Loadout vorgesehen. *[MB: prüfen, ob Drohnen verfügbar sind]*
 
 # Weitere Details (nur für Slottingtool)

@@ -1,0 +1,74 @@
+$grp GenericEntity {
+ TTT_Battle_N_Obj2 {
+  components {
+   RplComponent "{698D85420889AFDC}" {
+   }
+   CMA_DistantBattleComponent "{CFD9D1C4F5FE114F}" {
+   }
+  }
+  coords 2700 10 2050
+ }
+ TTT_Battle_S_Obj2 {
+  components {
+   RplComponent "{67AF8CB49F523D1F}" {
+   }
+   CMA_DistantBattleComponent "{B6D9D0A65267BCF5}" {
+   }
+  }
+  coords 2650 10 420
+ }
+ TTT_Battle_N_Obj3 {
+  components {
+   RplComponent "{4440CEBC611EF17F}" {
+   }
+   CMA_DistantBattleComponent "{482E5181C4F161E5}" {
+   }
+  }
+  coords 2450 10 2030
+ }
+ TTT_Battle_S_Obj3 {
+  components {
+   RplComponent "{F6622BE1D816832D}" {
+   }
+   CMA_DistantBattleComponent "{D24C0213E5EEEB72}" {
+   }
+  }
+  coords 2450 10 380
+ }
+ TTT_Battle_N_Obj4 {
+  components {
+   RplComponent "{B989CE115C9EF24A}" {
+   }
+   CMA_DistantBattleComponent "{2E2C9EEF2BC79487}" {
+   }
+  }
+  coords 2000 10 1830
+ }
+ TTT_Battle_S_Obj4 {
+  components {
+   RplComponent "{AE1500F55911087C}" {
+   }
+   CMA_DistantBattleComponent "{EE646060BE3CF300}" {
+   }
+  }
+  coords 2000 10 340
+ }
+ TTT_Battle_N_LoA {
+  components {
+   RplComponent "{C7359D943FAFE2C9}" {
+   }
+   CMA_DistantBattleComponent "{C81D0E828D44C57F}" {
+   }
+  }
+  coords 1750 10 1780
+ }
+ TTT_Battle_S_LoA {
+  components {
+   RplComponent "{2888ADADDA1EF073}" {
+   }
+   CMA_DistantBattleComponent "{F1F731EB1D908C4B}" {
+   }
+  }
+  coords 1750 10 340
+ }
+}
