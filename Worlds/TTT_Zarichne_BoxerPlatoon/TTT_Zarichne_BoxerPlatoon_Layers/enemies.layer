@@ -545,7 +545,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        TTT_ZAR_ActionDistantBattle "{6FC36740D34251F1}" {
         m_sBattleEntity "TTT_Battle_S_Obj2"
         m_fDuration 300
-        m_iIntensity Heavy
+        m_iIntensity Medium
         m_fDelay 20
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{03B030AA62A29288}" {
@@ -931,7 +931,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        TTT_ZAR_ActionDistantBattle "{E111430B8A0EF742}" {
         m_sBattleEntity "TTT_Battle_S_Obj3"
         m_fDuration 300
-        m_iIntensity Heavy
+        m_iIntensity Medium
         m_fDelay 30
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{4C66F6E5490FFE65}" {
@@ -1112,7 +1112,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        TTT_ZAR_ActionDistantBattle "{6D01EC6F0EC5D91A}" {
         m_sBattleEntity "TTT_Battle_S_Obj4"
         m_fDuration 300
-        m_iIntensity Heavy
+        m_iIntensity Medium
         m_fDelay 30
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{F8B96CC62CFEC6D7}" {
@@ -1360,13 +1360,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        TTT_ZAR_ActionDistantBattle "{C2D03C63206C91E7}" {
         m_sBattleEntity "TTT_Battle_N_LoA"
         m_fDuration 600
-        m_iIntensity Heavy
+        m_iIntensity Medium
         m_fDelay 15
        }
        TTT_ZAR_ActionDistantBattle "{C501BC3E622CED07}" {
         m_sBattleEntity "TTT_Battle_S_LoA"
         m_fDuration 600
-        m_iIntensity Heavy
+        m_iIntensity Medium
         m_fDelay 45
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{E04393E3F782BD8D}" {

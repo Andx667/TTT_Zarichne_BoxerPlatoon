@@ -6,7 +6,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{CFD9D1C4F5FE114F}" {
    }
   }
-  coords 2700 10 2050
+  coords 2700 10 2300
  }
  TTT_Battle_S_Obj2 {
   components {
@@ -15,7 +15,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{B6D9D0A65267BCF5}" {
    }
   }
-  coords 2650 10 420
+  coords 2650 10 160
  }
  TTT_Battle_N_Obj3 {
   components {
@@ -24,7 +24,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{482E5181C4F161E5}" {
    }
   }
-  coords 2450 10 2030
+  coords 2450 10 2280
  }
  TTT_Battle_S_Obj3 {
   components {
@@ -33,7 +33,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{D24C0213E5EEEB72}" {
    }
   }
-  coords 2450 10 380
+  coords 2450 10 160
  }
  TTT_Battle_N_Obj4 {
   components {
@@ -42,7 +42,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{2E2C9EEF2BC79487}" {
    }
   }
-  coords 2000 10 1830
+  coords 2000 10 2100
  }
  TTT_Battle_S_Obj4 {
   components {
@@ -51,7 +51,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{EE646060BE3CF300}" {
    }
   }
-  coords 2000 10 340
+  coords 2000 10 160
  }
  TTT_Battle_N_LoA {
   components {
@@ -60,7 +60,7 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{C81D0E828D44C57F}" {
    }
   }
-  coords 1750 10 1780
+  coords 1750 10 2050
  }
  TTT_Battle_S_LoA {
   components {
@@ -69,6 +69,6 @@ $grp GenericEntity {
    CMA_DistantBattleComponent "{F1F731EB1D908C4B}" {
    }
   }
-  coords 1750 10 340
+  coords 1750 10 160
  }
 }
