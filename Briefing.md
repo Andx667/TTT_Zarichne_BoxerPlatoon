@@ -108,11 +108,11 @@ Kein weiterer Nachschub im Einsatz. *[MB: Mengen prüfen und eintragen]*
 
 | Funkkreis | Frequenz | Führt | Teilnehmer | Hören mit |
 | --- | --- | --- | --- | --- |
-| Zugkanal | 40.0 MHz | ZF | ZTF, GF 1–3, Funker | stv. GF 1–3, Kommandant |
+| Zugkanal | 40.0 MHz | ZF | ZTF, GF 1–3 | stv. GF 1–3, Kommandant |
 | Bravo-1 | 41.0 MHz | GF 1 | stv. GF 1 | |
 | Bravo-2 | 42.0 MHz | GF 2 | stv. GF 2 | |
 | Bravo-3 | 43.0 MHz | GF 3 | stv. GF 3 | |
-| Bravo | 44.0 MHz | ZF | ZTF, Funker, Kommandant | |
+| Bravo | 44.0 MHz | ZF | ZTF, Kommandant | |
 
 Belegung der beiden Kanäle je Funkgerät:
 
@@ -120,14 +120,13 @@ Belegung der beiden Kanäle je Funkgerät:
 | --- | --- | --- | --- |
 | Zugführer | PRC-163 | Zugkanal 40.0 | Bravo 44.0 |
 | Zugtruppführer | PRC-163 | Zugkanal 40.0 | Bravo 44.0 |
-| Funker | PRC-77 | Zugkanal 40.0 | Bravo 44.0 |
 | Gruppenführer 1–3 | PRC-163 | Zugkanal 40.0 | eigene Gruppe 41.0 / 42.0 / 43.0 |
 | stv. Gruppenführer 1–3 | PRC-163 | Zugkanal 40.0 (mithören) | eigene Gruppe 41.0 / 42.0 / 43.0 |
 | Kommandant | PRC-163 | Bravo 44.0 | Zugkanal 40.0 (mithören) |
 
 - Die Gruppenführer führen ihre Gruppe auf dem Gruppenkanal. Der Zugtrupp fährt auf dem Boxer und führt Bravo-Auf auf dem Kanal Bravo (44.0).
 - Ein Kampfkanal für gemeinsam kämpfende Gruppen wird bei Bedarf vom ZF befohlen.
-- PRC-163: 32–68 MHz, PRC-77: 30–76 MHz, jeweils in 200-kHz-Schritten.
+- PRC-163: 32–68 MHz, in 200-kHz-Schritten.
 - Schützen und Fahrer haben kein Funkgerät und werden mit Stimme geführt.
 
 ### Kennzeichnung
@@ -136,9 +135,9 @@ Belegung der beiden Kanäle je Funkgerät:
 - Grüner Rauch: eigene Kräfte
 - Weißer Rauch: Blenden
 
-### Truppstruktur (29 Spieler)
+### Truppstruktur (27 Spieler)
 
-- **Bravo – Zugtrupp (5):** Zugführer, Zugtruppführer,  UAV-Bediener, Schütze
+- **Bravo – Zugtrupp (4):** Zugführer, Zugtruppführer, UAV-Bediener, Schütze
 - **Bravo-1 bis Bravo-3 – Gruppen (je 7):** Gruppenführer, stv. Gruppenführer (AG40), MG-Schütze (MG5), MG-Hilfsschütze, 2x Panzerfaustschütze, Einsatzersthelfer B
 - **Bravo-Auf – Besatzung (2):** Kommandant, Fahrer
 
