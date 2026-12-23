@@ -1,4 +1,4 @@
-# Boxer-Zug Torske
+# Brückenschlag
 
 <Link zum Missionsbild>
 
