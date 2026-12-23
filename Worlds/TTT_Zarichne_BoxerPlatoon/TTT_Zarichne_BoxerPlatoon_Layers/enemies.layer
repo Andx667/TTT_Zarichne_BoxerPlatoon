@@ -891,9 +891,9 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        Obj2_Reinf_Trigger {
         components {
-         SCR_ScenarioFrameworkSlotTrigger "{D9CF80C231DC64A6}" {
+         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
           m_aPlugins {
-           SCR_ScenarioFrameworkPluginTrigger "{FC4AC7600625396E}" {
+           SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
             m_fAreaRadius 160
             m_sActivatedByThisFaction "TTT_BW"
             m_bOnce 1
@@ -2040,7 +2040,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
  }
  Area_Obj2_Reinf {
   components {
-   SCR_ScenarioFrameworkArea "{0E8876EA5C87C313}" {
+   SCR_ScenarioFrameworkArea "{59E8CDC50969206E}" {
     m_bShowDebugShapesInWorkbench 1
     m_bExcludeFromDynamicDespawn 1
    }
@@ -2052,9 +2052,64 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
      coords 0 0 0
      {
       $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       Obj2_Reinf_WP_Cover_1 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{1832AA337B0F1A96}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 15 -7.090 -325
+       }
+       Obj2_Reinf_WP_Cover_2 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{590682176F95702D}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 37 -6.948 -370
+       }
+       Obj2_Reinf_WP_Cover_3 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{451A8523CBD16A67}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 37 -6.957 -410
+       }
+       Obj2_Reinf_WP_Cover_4 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{B8229C87039DE4AE}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 30 -7.090 -470
+       }
+       Obj2_Reinf_WP_Cover_5 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{DF89213AA0E4D2A9}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 22 -7.190 -520
+       }
        Obj2_Reinf_WP_TownNorth {
         components {
-         SCR_ScenarioFrameworkSlotWaypoint "{DA727F75819C0C25}" {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
           m_Waypoint SCR_ScenarioFrameworkWaypointMove "{AFD1B4804B9DE3CD}" {
            m_fCompletionRadius 15
            m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
@@ -2065,7 +2120,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        Obj2_Reinf_WP_Town {
         components {
-         SCR_ScenarioFrameworkSlotWaypoint "{0590461A642651F3}" {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
           m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{187D3A8FA1E0405B}" {
            m_fCompletionRadius 80
            m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
@@ -2076,7 +2131,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        Obj2_Reinf_WP_Hold {
         components {
-         SCR_ScenarioFrameworkSlotWaypoint "{7D0EE6A56E137131}" {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
           m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{F40D8EFC48FA3610}" {
            m_fCompletionRadius 40
            m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
@@ -2091,7 +2146,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     }
     Obj2_Reinf {
      components {
-      SCR_ScenarioFrameworkLayerBase "{8A0E9CEDCCF9D5BF}" {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
        m_sFactionKey "FIA"
        m_eActivationType ON_TRIGGER_ACTIVATION
       }
@@ -2101,10 +2156,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
        Obj2_Reinf_Squad {
         components {
-         SCR_ScenarioFrameworkSlotAI "{20356FF91B99B1C3}" {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{CE41AF625D05D0F0}Prefabs/Groups/INDFOR/Group_FIA_RifleSquad.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{02E9CCBD3A9A9AD6}" {
            m_aLayerName {
+            "Obj2_Reinf_WP_Cover_1"
+            "Obj2_Reinf_WP_Cover_2"
+            "Obj2_Reinf_WP_Cover_3"
+            "Obj2_Reinf_WP_Cover_4"
+            "Obj2_Reinf_WP_Cover_5"
             "Obj2_Reinf_WP_TownNorth"
             "Obj2_Reinf_WP_Town"
            }
@@ -2119,10 +2179,15 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        }
        Obj2_Reinf_FireTeam {
         components {
-         SCR_ScenarioFrameworkSlotAI "{C405E1640E97FC20}" {
+         SCR_ScenarioFrameworkSlotAI "{5A26B3E02AC77BA0}" {
           m_sObjectToSpawn "{5BEA04939D148B1D}Prefabs/Groups/INDFOR/Group_FIA_FireTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{F579E8F27F7E6D85}" {
            m_aLayerName {
+            "Obj2_Reinf_WP_Cover_1"
+            "Obj2_Reinf_WP_Cover_2"
+            "Obj2_Reinf_WP_Cover_3"
+            "Obj2_Reinf_WP_Cover_4"
+            "Obj2_Reinf_WP_Cover_5"
             "Obj2_Reinf_WP_TownNorth"
             "Obj2_Reinf_WP_Hold"
            }
