@@ -124,7 +124,11 @@ $grp Vehicle : "{1BEF75DDD16C0C54}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_T
  TTT_Boxer0_M2 {
   components {
    BWAR_VehicleNumberComponent "{6E7A1C04B2D83F10}" {
+    m_iDigitCount 2
     m_sPresetNumber "01"
+   }
+   SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
+    m_bTTT_SHD_Shielded 1
    }
   }
   coords 4524.546 17.285 1374.613
@@ -132,6 +136,10 @@ $grp Vehicle : "{1BEF75DDD16C0C54}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_T
  }
  TTT_Boxer2_M2 {
   components {
+   BWAR_VehicleNumberComponent "{6E7A1C04B2D83F10}" {
+    m_iDigitCount 2
+    m_sPresetNumber "03"
+   }
    SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
     m_bTTT_SHD_Shielded 1
    }
