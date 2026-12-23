@@ -123,8 +123,8 @@ $grp SCR_AIGroup : "{12732CBB91C88C27}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_T
 $grp Vehicle : "{1BEF75DDD16C0C54}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_TTT_BW_Fleck_BoxerSquadM2.et" {
  TTT_Boxer0_M2 {
   components {
-   SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
-    m_bTTT_SHD_Shielded 1
+   BWAR_VehicleNumberComponent "{6E7A1C04B2D83F10}" {
+    m_sPresetNumber "01"
    }
   }
   coords 4524.546 17.285 1374.613
@@ -136,28 +136,39 @@ $grp Vehicle : "{1BEF75DDD16C0C54}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_T
     m_bTTT_SHD_Shielded 1
    }
   }
-  coords 4523.652 19.521 1314.387
-  angles -0.006 -89.945 6.242
+  Flags 0 0x1
+  coords 4572.258 121.274 117.59
+  angles 0 -89.945 0
  }
 }
 $grp Vehicle : "{8C93A2CCCB7E2CCE}Prefabs/Vehicles/BLUFOR/TTT_BW/Fleck/Vehicle_TTT_BW_Fleck_BoxerSquadGMW.et" {
  TTT_Boxer1_GMW {
   components {
+   BWAR_VehicleNumberComponent "{6E7A1C04B2D83F10}" {
+    m_iDigitCount 2
+    m_sPresetNumber "02"
+   }
    SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
     m_bTTT_SHD_Shielded 1
    }
   }
-  coords 4527.291 17.811 1343.415
-  angles -0.895 -89.986 0.895
+  Flags 0 0x1
+  coords 4568.69 125.771 82.526
+  angles 0 -89.986 0
  }
  TTT_Boxer3_GMW {
   components {
+   BWAR_VehicleNumberComponent "{6E7A1C04B2D83F10}" {
+    m_iDigitCount 2
+    m_sPresetNumber "04"
+   }
    SCR_WheeledDamageManagerComponent "{141326E9FD94FE40}" {
     m_bTTT_SHD_Shielded 1
    }
   }
-  coords 4527.251 21.501 1283.574
-  angles -1.793 -90.166 -0.89
+  Flags 0 0x1
+  coords 4553.555 122.245 106.188
+  angles 0 -90.166 0
  }
 }
 SCR_AIGroup TTT_PlatoonHQ : "{C5AA0435603AF6CB}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_TTT_BW_Fleck_BoxerPlatoonHQ.et" {
@@ -172,23 +183,13 @@ SCR_AIGroup TTT_PlatoonHQ : "{C5AA0435603AF6CB}Prefabs/Groups/BLUFOR/TTT_BW/Flec
    coords 0 0 -3
    angles 0 -90 0
   }
-  SCR_ChimeraCharacter : "{CED6D866BE81AB89}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_RadioOperator.et" {
-   coords 2 0 0
-   angles 0 -90 0
-  }
   SCR_ChimeraCharacter : "{DD6307945EDBB508}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_PlatoonLeader.et" {
    coords 0 0 0
    angles 0 -90 0
   }
-  $grp SCR_ChimeraCharacter : "{F2D892D08725245E}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_UAVOperator.et" {
-   {
-    coords 2 0 -3
-    angles 0 -90 0
-   }
-   {
-    coords 4 0 -3
-    angles 0 -90 0
-   }
+  SCR_ChimeraCharacter : "{F2D892D08725245E}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_UAVOperator.et" {
+   coords 2 0 -3
+   angles 0 -90 0
   }
   SCR_ChimeraCharacter : "{FDC878E5E8AF206F}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_Rifleman.et" {
    coords 6 0 -3
@@ -196,76 +197,21 @@ SCR_AIGroup TTT_PlatoonHQ : "{C5AA0435603AF6CB}Prefabs/Groups/BLUFOR/TTT_BW/Flec
   }
  }
 }
-$grp SCR_AIGroup : "{F494496F0657CEEA}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_TTT_BW_Fleck_BoxerCrew.et" {
- TTT_Crew0 {
-  coords 4537.291 17.261 1376.415
-  angles -7.125 -0.014 0.002
-  m_iGroupRadioFrequency 44000
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Bravo-Auf"
-  m_iTTT_LOB_Order 11
-  {
-   SCR_ChimeraCharacter : "{1207C64B2C70C615}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewDriver.et" {
-    coords 2 0 0
-    angles 0 -90 0
-   }
-   SCR_ChimeraCharacter : "{588FB2D8FEF9CE4A}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewCommander.et" {
-    coords 0 0 0
-    angles 0 -90 0
-   }
+SCR_AIGroup TTT_Crew0 : "{F494496F0657CEEA}Prefabs/Groups/BLUFOR/TTT_BW/Fleck/Group_TTT_BW_Fleck_BoxerCrew.et" {
+ coords 4537.291 17.261 1376.415
+ angles -7.125 -0.014 0.002
+ m_iGroupRadioFrequency 44000
+ m_bTTT_LOB_Playable 1
+ m_sTTT_LOB_Name "Bravo-Auf"
+ m_iTTT_LOB_Order 11
+ {
+  SCR_ChimeraCharacter : "{1207C64B2C70C615}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewDriver.et" {
+   coords 2 0 0
+   angles 0 -90 0
   }
- }
- TTT_Crew1 {
-  coords 4537.291 18.23 1346.415
-  m_iGroupRadioFrequency 41000
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Bravo-1-Auf"
-  m_iTTT_LOB_Order 21
-  {
-   SCR_ChimeraCharacter : "{1207C64B2C70C615}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewDriver.et" {
-    coords 2 0 0
-    angles 0 -90 0
-   }
-   SCR_ChimeraCharacter : "{588FB2D8FEF9CE4A}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewCommander.et" {
-    coords 0 0 0
-    angles 0 -90 0
-   }
-  }
- }
- TTT_Crew2 {
-  coords 4537.291 17.637 1316.415
-  angles -5.354 0.084 -0.899
-  m_iGroupRadioFrequency 42000
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Bravo-2-Auf"
-  m_iTTT_LOB_Order 31
-  {
-   SCR_ChimeraCharacter : "{1207C64B2C70C615}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewDriver.et" {
-    coords 2 0 0
-    angles 0 -90 0
-   }
-   SCR_ChimeraCharacter : "{588FB2D8FEF9CE4A}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewCommander.et" {
-    coords 0 0 0
-    angles 0 -90 0
-   }
-  }
- }
- TTT_Crew3 {
-  coords 4537.291 17.574 1286.415
-  angles 0 0 -0.895
-  m_iGroupRadioFrequency 43000
-  m_bTTT_LOB_Playable 1
-  m_sTTT_LOB_Name "Bravo-3-Auf"
-  m_iTTT_LOB_Order 41
-  {
-   SCR_ChimeraCharacter : "{1207C64B2C70C615}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewDriver.et" {
-    coords 2 0 0
-    angles 0 -90 0
-   }
-   SCR_ChimeraCharacter : "{588FB2D8FEF9CE4A}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewCommander.et" {
-    coords 0 0 0
-    angles 0 -90 0
-   }
+  SCR_ChimeraCharacter : "{588FB2D8FEF9CE4A}Prefabs/Characters/Factions/BLUFOR/TTT_BW/Fleck/Character_TTT_BW_Fleck_CrewCommander.et" {
+   coords 0 0 0
+   angles 0 -90 0
   }
  }
 }
