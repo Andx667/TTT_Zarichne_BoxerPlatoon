@@ -1302,7 +1302,7 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       m_sTaskPrefab "{888DC29A0B4F3F20}Prefabs/Systems/ScenarioFramework/Tasks/TaskDefend.et"
       m_eTaskNotificationSettings 0
       m_sTriggerName "Obj4_DefendTrigger"
-      m_sCountdownTitleText "HOEHE HALTEN"
+      m_bDisplayCountdownHUD 0
       m_fDefendTime 600
       m_aFactionSettings {
        SCR_ScenarioFrameworkTaskDefendAttackingFaction "{679789A24CDF5A2A}" {
