@@ -532,20 +532,20 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj1_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
-      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_sTaskTitle "Obj 1 - Stellungen"
       m_sTaskDescription "Nehmt die Grabenstellungen am Ostrand von Torske."
+      m_eTaskNotificationSettings 0
       m_aTriggerActionsOnFinish {
        TTT_ZAR_ActionDistantBattle "{610F2779096551BF}" {
         m_sBattleEntity "TTT_Battle_N_Obj2"
         m_fDuration 300
-        m_iIntensity 1
+        m_iIntensity Medium
        }
        TTT_ZAR_ActionDistantBattle "{6FC36740D34251F1}" {
         m_sBattleEntity "TTT_Battle_S_Obj2"
         m_fDuration 300
-        m_iIntensity 2
+        m_iIntensity Heavy
         m_fDelay 20
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{03B030AA62A29288}" {
@@ -850,25 +850,88 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       }
      }
     }
+    Obj2_CA_Alarm {
+     components {
+      SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
+       m_eActivationType ON_TRIGGER_ACTIVATION
+      }
+     }
+     coords 0 1.14 0
+     {
+      $grp GenericEntity : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
+       Obj2_CA_Trigger {
+        components {
+         SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
+            m_fAreaRadius 90
+            m_eActivationPresence ANY_CHARACTER
+            m_aCustomTriggerConditions {
+             SCR_CustomTriggerConditionsFactionControl "{6B1E2F9A3C7D4E05}" {
+              m_aControlFactionKeys {
+               "TTT_BW"
+              }
+              m_eComparisonOperator GREATER_THEN
+              m_fControlRatio 0.4
+             }
+            }
+            m_bOnce 1
+            m_aFinishedActions {
+             SCR_ScenarioFrameworkActionSpawnObjects "{7C2A4D8E1F3B5A16}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "Obj2_CA"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords 0 0 0
+       }
+       Obj2_Reinf_Trigger {
+        components {
+         SCR_ScenarioFrameworkSlotTrigger "{D9CF80C231DC64A6}" {
+          m_aPlugins {
+           SCR_ScenarioFrameworkPluginTrigger "{FC4AC7600625396E}" {
+            m_fAreaRadius 160
+            m_sActivatedByThisFaction "TTT_BW"
+            m_bOnce 1
+            m_aFinishedActions {
+             SCR_ScenarioFrameworkActionSpawnObjects "{3BD2BA0823EE17D2}" {
+              m_aNameOfObjectsToSpawnOnActivation {
+               "Obj2_Reinf"
+              }
+             }
+            }
+           }
+          }
+         }
+        }
+        coords 0 0 0
+       }
+      }
+     }
+    }
    }
    GenericEntity Obj2_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
-      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 2 - Torske"
       m_sTaskDescription "Kaempft euch durch Torske und saeubert den Ortskern."
+      m_eTaskNotificationSettings 0
       m_aTriggerActionsOnFinish {
        TTT_ZAR_ActionDistantBattle "{AF43A26F691AE189}" {
         m_sBattleEntity "TTT_Battle_N_Obj3"
         m_fDuration 300
-        m_iIntensity 1
+        m_iIntensity Medium
        }
        TTT_ZAR_ActionDistantBattle "{E111430B8A0EF742}" {
         m_sBattleEntity "TTT_Battle_S_Obj3"
         m_fDuration 300
-        m_iIntensity 2
+        m_iIntensity Heavy
         m_fDelay 30
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{4C66F6E5490FFE65}" {
@@ -891,67 +954,6 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
            "SCR_ChimeraCharacter"
           }
           m_sActivatedByThisFaction "TTT_BW"
-         }
-        }
-       }
-      }
-      coords 0 0 0
-     }
-    }
-   }
-   GenericEntity Obj2_CA_Alarm : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
-    components {
-     SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
-      m_eActivationType ON_TRIGGER_ACTIVATION
-     }
-    }
-    coords 0 1.14 0
-    {
-     GenericEntity Obj2_CA_Trigger : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
-      components {
-       SCR_ScenarioFrameworkSlotTrigger "{5A4B5098DE424991}" {
-        m_aPlugins {
-         SCR_ScenarioFrameworkPluginTrigger "{5AC53D73FCB1F805}" {
-          m_fAreaRadius 90
-          m_eActivationPresence ANY_CHARACTER
-          m_aCustomTriggerConditions {
-           SCR_CustomTriggerConditionsFactionControl "{6B1E2F9A3C7D4E05}" {
-            m_aControlFactionKeys {
-             "TTT_BW"
-            }
-            m_eComparisonOperator GREATER_THEN
-            m_fControlRatio 0.4
-           }
-          }
-          m_bOnce 1
-          m_aFinishedActions {
-           SCR_ScenarioFrameworkActionSpawnObjects "{7C2A4D8E1F3B5A16}" {
-            m_aNameOfObjectsToSpawnOnActivation {
-             "Obj2_CA"
-            }
-           }
-          }
-         }
-        }
-       }
-      }
-      coords 0 0 0
-     }
-     GenericEntity Obj2_Reinf_Trigger : "{D183AFE8DAF9793D}Prefabs/Systems/ScenarioFramework/Components/SlotPlayerTrigger.et" {
-      components {
-       SCR_ScenarioFrameworkSlotTrigger "{D9CF80C231DC64A6}" {
-        m_aPlugins {
-         SCR_ScenarioFrameworkPluginTrigger "{FC4AC7600625396E}" {
-          m_fAreaRadius 160
-          m_sActivatedByThisFaction "TTT_BW"
-          m_bOnce 1
-          m_aFinishedActions {
-           SCR_ScenarioFrameworkActionSpawnObjects "{3BD2BA0823EE17D2}" {
-            m_aNameOfObjectsToSpawnOnActivation {
-             "Obj2_Reinf"
-            }
-           }
-          }
          }
         }
        }
@@ -1096,21 +1098,21 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj3_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
-      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 3 - Bruecke"
       m_sTaskDescription "Nehmt die Bruecke und den Brueckenkopf am Westufer."
+      m_eTaskNotificationSettings 0
       m_aTriggerActionsOnFinish {
        TTT_ZAR_ActionDistantBattle "{4F9DA2B7C54B6E2E}" {
         m_sBattleEntity "TTT_Battle_N_Obj4"
         m_fDuration 300
-        m_iIntensity 1
+        m_iIntensity Medium
        }
        TTT_ZAR_ActionDistantBattle "{6D01EC6F0EC5D91A}" {
         m_sBattleEntity "TTT_Battle_S_Obj4"
         m_fDuration 300
-        m_iIntensity 2
+        m_iIntensity Heavy
         m_fDelay 30
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{F8B96CC62CFEC6D7}" {
@@ -1293,12 +1295,12 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj4_Defend : "{775C493CE872C3A5}Prefabs/Systems/ScenarioFramework/Components/LayerTaskDefend.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskDefend "{5C52E161174024CB}" {
-      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 4 - Hoehe halten"
       m_sTaskDescription "Haltet die Hoehe an der LoA gegen den sowjetischen Gegenangriff."
       m_sTaskPrefab "{888DC29A0B4F3F20}Prefabs/Systems/ScenarioFramework/Tasks/TaskDefend.et"
+      m_eTaskNotificationSettings 0
       m_sTriggerName "Obj4_DefendTrigger"
       m_sCountdownTitleText "HOEHE HALTEN"
       m_fDefendTime 600
@@ -1349,22 +1351,22 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
    GenericEntity Obj4_Task : "{CDC0845AD90BA073}Prefabs/Systems/ScenarioFramework/Components/LayerTaskClearArea.et" {
     components {
      SCR_ScenarioFrameworkLayerTaskClearArea "{5A6513F46D132331}" {
-      m_eTaskNotificationSettings 0
       m_sFactionKey "TTT_BW"
       m_eActivationType ON_TRIGGER_ACTIVATION
       m_sTaskTitle "Obj 4 - Hoehe"
       m_sTaskDescription "Nehmt die Hoehe westlich des Flusses an der LoA."
+      m_eTaskNotificationSettings 0
       m_aTriggerActionsOnFinish {
        TTT_ZAR_ActionDistantBattle "{C2D03C63206C91E7}" {
         m_sBattleEntity "TTT_Battle_N_LoA"
         m_fDuration 600
-        m_iIntensity 2
+        m_iIntensity Heavy
         m_fDelay 15
        }
        TTT_ZAR_ActionDistantBattle "{C501BC3E622CED07}" {
         m_sBattleEntity "TTT_Battle_S_LoA"
         m_fDuration 600
-        m_iIntensity 2
+        m_iIntensity Heavy
         m_fDelay 45
        }
        SCR_ScenarioFrameworkActionSpawnObjects "{E04393E3F782BD8D}" {
@@ -1405,11 +1407,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     m_bExcludeFromDynamicDespawn 1
    }
   }
-  coords 1320 12.81 850
+  coords 932.255 12.81 837.773
   {
    $grp GenericEntity : "{5F9FFF4BF027B3A3}Prefabs/Systems/ScenarioFramework/Components/Layer.et" {
     CA_BTR_GetIn {
-     coords -4 -2 72
+     coords -4 2.315 72
      {
       GenericEntity CA_WP_BTR_GetIn : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
        components {
@@ -1434,7 +1436,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        m_eActivationType ON_TRIGGER_ACTIVATION
       }
      }
-     coords 0 0 0
+     coords 0 2.44 0
+     angles -0.895 -0.014 0.895
      {
       $grp GenericEntity : "{8D43830F02C3F114}Prefabs/Systems/ScenarioFramework/Components/SlotAI.et" {
        CA_BTR_Crew {
@@ -1454,7 +1457,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bForceStayInVehicle 1
          }
         }
-        coords -4 -2 62
+        coords -3.999 0.863 61.994
+        angles 0.895 0 -0.895
        }
        CA_Squad1 {
         components {
@@ -1471,7 +1475,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eCombatBehaviorType OFFENSIVE
          }
         }
-        coords -20 0 0
+        coords -20 -0.163 0.002
+        angles 0.895 0 -0.895
        }
        CA_Squad2 {
         components {
@@ -1488,7 +1493,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eCombatBehaviorType OFFENSIVE
          }
         }
-        coords 0 -1.81 50
+        coords 0.001 0.74 49.994
+        angles 0.895 0 -0.895
        }
        CA_AT {
         components {
@@ -1505,7 +1511,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eCombatBehaviorType OFFENSIVE
          }
         }
-        coords -10 1.81 -50
+        coords -10.001 -0.787 -49.994
+        angles 0.895 0 -0.895
        }
        CA_MG {
         components {
@@ -1522,7 +1529,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_eCombatBehaviorType OFFENSIVE
          }
         }
-        coords 20 -0.72 10
+        coords 20 0.341 9.996
+        angles 0.895 0 -0.895
        }
       }
       GenericEntity CA_BTR : "{AA01691FDC4E9167}Prefabs/Systems/ScenarioFramework/Components/Slot.et" {
@@ -1531,8 +1539,8 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
          m_sObjectToSpawn "{C012BB3488BEA0C2}Prefabs/Vehicles/Wheeled/BTR70/BTR70.et"
         }
        }
-       coords -4 -2 72
-       angles 0 65 0
+       coords 0.53 1.646 69.539
+       angles 1.189 65.011 -14.567
       }
      }
     }
@@ -1609,38 +1617,40 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     Obj2_CA_WP {
      coords 0 0 0
      {
-      GenericEntity Obj2_CA_WP_BridgeWest : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       components {
-        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-         m_Waypoint SCR_ScenarioFrameworkWaypointMove "{8D3F1A6C2B9E4F27}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       Obj2_CA_WP_BridgeWest {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{8D3F1A6C2B9E4F27}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
          }
         }
+        coords 122 -0.71 -4
        }
-       coords 122 -0.71 -4
-      }
-      GenericEntity Obj2_CA_WP_BridgeEast : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       components {
-        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-         m_Waypoint SCR_ScenarioFrameworkWaypointMove "{9E4A2B7D3CAF5038}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+       Obj2_CA_WP_BridgeEast {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{9E4A2B7D3CAF5038}" {
+           m_fCompletionRadius 10
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
          }
         }
+        coords 202 -0.71 5
        }
-       coords 202 -0.71 5
-      }
-      GenericEntity Obj2_CA_WP_Village : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       components {
-        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
-         m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{AF5B3C8E4DB06149}" {
-          m_fCompletionRadius 60
-          m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+       Obj2_CA_WP_Village {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{AF5B3C8E4DB06149}" {
+           m_fCompletionRadius 60
+           m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+          }
          }
         }
+        coords 377 -0.72 158
        }
-       coords 377 -0.72 158
       }
      }
     }
@@ -1713,39 +1723,41 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
     Obj2_Reinf_WP {
      coords 0 0 0
      {
-      GenericEntity Obj2_Reinf_WP_TownNorth : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       components {
-        SCR_ScenarioFrameworkSlotWaypoint "{DA727F75819C0C25}" {
-         m_Waypoint SCR_ScenarioFrameworkWaypointMove "{AFD1B4804B9DE3CD}" {
-          m_fCompletionRadius 15
-          m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       Obj2_Reinf_WP_TownNorth {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{DA727F75819C0C25}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{AFD1B4804B9DE3CD}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
          }
         }
+        coords -5 -7.19 -555
        }
-       coords -5 -7.19 -555
-      }
-      GenericEntity Obj2_Reinf_WP_Town : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       components {
-        SCR_ScenarioFrameworkSlotWaypoint "{0590461A642651F3}" {
-         m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{187D3A8FA1E0405B}" {
-          m_fCompletionRadius 80
-          m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+       Obj2_Reinf_WP_Town {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{0590461A642651F3}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointSearchAndDestroy "{187D3A8FA1E0405B}" {
+           m_fCompletionRadius 80
+           m_sWaypointPrefab "{B3E7B8DC2BAB8ACC}Prefabs/AI/Waypoints/AIWaypoint_SearchAndDestroy.et"
+          }
          }
         }
+        coords -13 -8.33 -662
        }
-       coords -13 -8.33 -662
-      }
-      GenericEntity Obj2_Reinf_WP_Hold : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
-       components {
-        SCR_ScenarioFrameworkSlotWaypoint "{7D0EE6A56E137131}" {
-         m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{F40D8EFC48FA3610}" {
-          m_fCompletionRadius 40
-          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
-          m_fHoldingTime -1
+       Obj2_Reinf_WP_Hold {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{7D0EE6A56E137131}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{F40D8EFC48FA3610}" {
+           m_fCompletionRadius 40
+           m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
+           m_fHoldingTime -1
+          }
          }
         }
+        coords -15 -7.78 -620
        }
-       coords -15 -7.78 -620
       }
      }
     }
