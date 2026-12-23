@@ -1429,6 +1429,289 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
       }
      }
     }
+    CA_Routes {
+     coords 0 0 0
+     {
+      $grp GenericEntity : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       CA_WP_Centre_1 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{99BF49F551D3FEE2}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 147.745 1.018 30.227
+       }
+       CA_WP_Centre_2 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{267C1A63C3536B3C}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 257.745 -0.250 52.227
+       }
+       CA_WP_Centre_3 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{A9DFC92CB24BB4C1}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 357.745 -1.811 83.227
+       }
+       CA_WP_Centre_4 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{4FD8D0C1524F6102}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 467.745 -3.070 70.227
+       }
+       CA_WP_Centre_5 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{A792B804A4CB319E}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 547.745 -4.116 74.227
+       }
+       CA_WP_Centre_6 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{7D52BAB4D6DD94E4}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 627.745 -4.816 54.227
+       }
+       CA_WP_Centre_7 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{848A2CAF0157CA3B}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 717.745 -5.810 55.227
+       }
+       CA_WP_Centre_8 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{FD7FF2ECDEE6185A}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 775.745 -6.906 67.227
+       }
+       CA_WP_Centre_9 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{906484C9C7A85D86}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 837.745 -2.860 87.227
+       }
+       CA_WP_Centre_10 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{BB0E72CF41E1C8B3}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 937.745 10.015 97.227
+       }
+       CA_WP_South_1 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{753502C8423B0F41}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 39.745 1.856 -97.773
+       }
+       CA_WP_South_2 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{E66E23AC0FFF16E6}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 142.745 2.815 -147.773
+       }
+       CA_WP_South_3 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{D1A87E393B075DAE}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 297.745 4.780 -157.773
+       }
+       CA_WP_South_4 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{84ACF96D4BE0A1E1}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 467.745 7.720 -177.773
+       }
+       CA_WP_South_5 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{F02ECBF3EDC925E2}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 627.745 1.175 -192.773
+       }
+       CA_WP_South_6 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{525904C947121B3E}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 702.745 -1.155 -197.773
+       }
+       CA_WP_South_7 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{A6FE00D7117530B7}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 757.745 -2.750 -177.773
+       }
+       CA_WP_South_8 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{EA22BFA9DB27C1D3}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 837.745 0.024 -195.773
+       }
+       CA_WP_South_9 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{B23D78C9AB3AA05D}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 942.745 10.830 -177.773
+       }
+       CA_WP_South_10 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{CBB20666672FDAE5}" {
+           m_fCompletionRadius 15
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 962.745 17.285 -107.773
+       }
+       CA_WP_BTR_1 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{F6CC69E6897AFD53}" {
+           m_fCompletionRadius 20
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 187.745 0.470 77.227
+       }
+       CA_WP_BTR_2 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{5BE9E37C6594275B}" {
+           m_fCompletionRadius 20
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 417.745 -2.154 59.227
+       }
+       CA_WP_BTR_3 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{1438E228E436FE35}" {
+           m_fCompletionRadius 20
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 542.745 -4.005 70.227
+       }
+       CA_WP_BTR_4 {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointMove "{B38CCCEED2A93084}" {
+           m_fCompletionRadius 20
+           m_sWaypointPrefab "{750A8D1695BD6998}Prefabs/AI/Waypoints/AIWaypoint_Move.et"
+          }
+         }
+        }
+        coords 657.745 -4.370 -37.773
+       }
+       CA_WP_BTR_Overwatch {
+        components {
+         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+          m_Waypoint SCR_ScenarioFrameworkWaypointWait "{278919ED18B687E1}" {
+           m_fCompletionRadius 20
+           m_sWaypointPrefab "{531EC45063C1F57B}Prefabs/AI/Waypoints/AIWaypoint_Wait.et"
+           m_fHoldingTime 240
+          }
+         }
+        }
+        coords 782.745 -4.840 -67.773
+       }
+      }
+     }
+    }
     CA_USSR {
      components {
       SCR_ScenarioFrameworkLayerBase "{5A2283EA2A0B4B14}" {
@@ -1447,6 +1730,11 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{F8EC588A86DB2525}" {
            m_aLayerName {
             "CA_WP_BTR_GetIn"
+            "CA_WP_BTR_1"
+            "CA_WP_BTR_2"
+            "CA_WP_BTR_3"
+            "CA_WP_BTR_4"
+            "CA_WP_BTR_Overwatch"
             "CA_WP_Obj4"
            }
           }
@@ -1466,6 +1754,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{23A06B52357D63E1}" {
            m_aLayerName {
+            "CA_WP_South_1"
+            "CA_WP_South_2"
+            "CA_WP_South_3"
+            "CA_WP_South_4"
+            "CA_WP_South_5"
+            "CA_WP_South_6"
+            "CA_WP_South_7"
+            "CA_WP_South_8"
+            "CA_WP_South_9"
+            "CA_WP_South_10"
             "CA_WP_Obj4"
            }
           }
@@ -1484,6 +1782,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{E552DABF3636C2AD}Prefabs/Groups/OPFOR/Group_USSR_RifleSquad.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{99211AB4875CA35F}" {
            m_aLayerName {
+            "CA_WP_Centre_1"
+            "CA_WP_Centre_2"
+            "CA_WP_Centre_3"
+            "CA_WP_Centre_4"
+            "CA_WP_Centre_5"
+            "CA_WP_Centre_6"
+            "CA_WP_Centre_7"
+            "CA_WP_Centre_8"
+            "CA_WP_Centre_9"
+            "CA_WP_Centre_10"
             "CA_WP_Obj4"
            }
           }
@@ -1502,6 +1810,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{96BAB56E6558788E}Prefabs/Groups/OPFOR/Group_USSR_Team_AT.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{EDD2CE50250C727B}" {
            m_aLayerName {
+            "CA_WP_South_1"
+            "CA_WP_South_2"
+            "CA_WP_South_3"
+            "CA_WP_South_4"
+            "CA_WP_South_5"
+            "CA_WP_South_6"
+            "CA_WP_South_7"
+            "CA_WP_South_8"
+            "CA_WP_South_9"
+            "CA_WP_South_10"
             "CA_WP_Obj4"
            }
           }
@@ -1520,6 +1838,16 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{A2F75E45C66B1C0A}Prefabs/Groups/OPFOR/Group_USSR_MachineGunTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{66247C650A0AD26C}" {
            m_aLayerName {
+            "CA_WP_Centre_1"
+            "CA_WP_Centre_2"
+            "CA_WP_Centre_3"
+            "CA_WP_Centre_4"
+            "CA_WP_Centre_5"
+            "CA_WP_Centre_6"
+            "CA_WP_Centre_7"
+            "CA_WP_Centre_8"
+            "CA_WP_Centre_9"
+            "CA_WP_Centre_10"
             "CA_WP_Obj4"
            }
           }
