@@ -2,9 +2,9 @@ SCR_AIWorld : "{66048E60E9D7AB77}Prefabs/AI/SCR_AIWorld_Zarichne.et" {
  components {
   SCR_AISettingsComponent "{512CCCD0856CB4B9}" {
    m_bUseConfigFiles 0
-   m_bGlobalUseConfigFiles 0
-   m_iKillUnconsciousChance 0
    m_iSuppressRocketLauncherAmmoThreshold 4
+   m_iKillUnconsciousChance 0
+   m_bGlobalUseConfigFiles 0
   }
  }
  coords 4540 18.8 1400
@@ -19,6 +19,23 @@ SCR_BaseGameMode TTT_GameMode : "{CB99F1B96052F86B}Prefabs/MP/Modes/TTT_LOB_Game
   }
  }
  coords 4540 19.16 1390
+ {
+  SCR_FactionManager {
+   ID "E317CBBE93EA7A4E"
+   Factions {
+    SCR_Faction "{56DEAC40D3C2E623}" {
+     m_aFriendlyFactionsIds {
+      "FIA"
+     }
+    }
+    SCR_Faction "{56DEAC40D132400B}" {
+     m_aFriendlyFactionsIds {
+      "USSR"
+     }
+    }
+   }
+  }
+ }
 }
 SCR_LoadoutManager : "{B54D08AEA74A5354}Prefabs/MP/Managers/Loadouts/LoadoutManager_Editor.et" {
  coords 4540 17.39 1380
