@@ -4,7 +4,7 @@
 
 ## Lage
 
-Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festgesetzt und sperrt mit dem Ort und der Brücke den Übergang über den Fluss nach Westen. Der eigene Zug ist ostwärts Torske aufgesessen bereitgestellt und soll den Übergang öffnen. Westlich des Flusses stehen russische Kräfte, die einen Verlust der Brücke nicht hinnehmen werden.
+Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festgesetzt und sperrt mit dem Ort und der Brücke den Übergang über den Fluss nach Westen. Der eigene Zug ist ostwärts Torske bereitgestellt und soll den Übergang öffnen. Westlich des Flusses stehen russische Kräfte, die einen Verlust der Brücke nicht hinnehmen werden.
 
 <Link zur Lagekarte>
 
@@ -26,14 +26,14 @@ Die Freiheits- und Unabhängigkeitsarmee (FIA) hat sich in und um Torske festges
 
 **Russische Armee, westlich der LoA**
 
-- Ca. 1 Zug abgesessene Infanterie (2 Schützengruppen, 1 Panzerabwehrtrupp, 1 MG-Trupp) im Raum 132 085, etwa 650 m westlich der Höhe.
+- Ca. 1 Zug abgesessene Infanterie (2 Schützengruppen, 1 Panzerabwehrtrupp, 1 MG-Trupp) im Raum 075 061, etwa 1,2 km westlich der Höhe.
 - Vermutete Absicht: Gegenangriff auf die Höhe, sobald die FIA sie verloren hat. Angriffsrichtung von Westen.
 - Keine Fahrzeuge aufgeklärt.
 
 ### Eigene Lage
 
 - Der übergeordnete Truppenteil will den Flussübergang bei Torske öffnen, um Kräfte nach Westen nachzuführen. Dafür braucht er die Brücke und die beherrschende Höhe westlich davon in eigener Hand.
-- Der OPL steht ein Boxer-Zug zur Verfügung: Zugtrupp (Bravo), drei Boxer-Gruppen (Bravo-1 bis Bravo-3) und vier Besatzungen (Bravo-Auf, Bravo-1-Auf bis Bravo-3-Auf) mit 2x Boxer (M2) und 2x Boxer (GMW).
+- Der OPL steht ein Infanteriezug mit einem Boxer zur Verfügung: Zugtrupp (Bravo), drei Gruppen zu Fuß (Bravo-1 bis Bravo-3) und eine Besatzung (Bravo-Auf) mit 1x Boxer (M2).
 - Ausgangsraum: ostwärts Torske, Gitter 449 139.
 - Gefechtsstreifen siehe Lagekarte:
   - BHL: von der Straßengabel bei 427 179 nach Süden über 419 134 zur Wegegabel bei 404 120, dann den Weg entlang bis 389 112.
@@ -84,24 +84,23 @@ und hält die Höhe an der LoA gegen den russischen Gegenangriff.
 
 | Fahrzeug | Bewaffnung | Anzahl | Ort |
 | --- | --- | --- | --- |
-| Boxer (M2) | 12,7 mm M2 | 2 | Ausgangsraum |
-| Boxer (GMW) | 40 mm GMW | 2 | Ausgangsraum |
+| Boxer (M2) | 12,7 mm M2 | 1 | Ausgangsraum |
 
 - Kein Ersatz.
-- Zuordnung: Boxer 0 (M2) Bravo, Boxer 1 (GMW) Bravo-1, Boxer 2 (M2) Bravo-2, Boxer 3 (GMW) Bravo-3. Jeder Boxer wird von der zugehörigen Besatzung gefahren: Bravo-Auf, Bravo-1-Auf, Bravo-2-Auf bzw. Bravo-3-Auf.
-- Aufstellung im Ausgangsraum: die Boxer von Nord nach Süd in der Reihenfolge 0 bis 3, Front nach Westen. Jede Gruppe steht hinter ihrem Boxer: Führer in der Mitte, dahinter sein Trupp; links von ihm der Stellvertreter mit dem Rest der Gruppe; rechts von ihm die Besatzung.
+- Zuordnung: Der Boxer gehört zum Zugtrupp (Bravo) und wird von Bravo-Auf gefahren. Bravo-1 bis Bravo-3 gehen zu Fuß vor.
+- Aufstellung im Ausgangsraum: von Nord nach Süd Bravo, Bravo-1, Bravo-2, Bravo-3, Front nach Westen. Der Zugtrupp und die Besatzung stehen hinter dem Boxer. In jeder Gruppe steht der Führer mit seinem Trupp rechts, links von ihm der Stellvertreter mit dem Rest der Gruppe.
 
 ### Material
 
-Jeder Boxer führt als Bordbeladung mit:
+Der Boxer führt als Bordbeladung mit:
 
-- Munition 5,56 mm (G36), 7,62 mm (MG5) und Bordmunition (M2 bzw. GMW)
+- Munition 5,56 mm (G36), 7,62 mm (MG5) und Bordmunition (M2)
 - Panzerfaust 3 mit Patrone DM72A1 und Bunkerfaust
 - Handgranaten DM51, 40 mm Granaten, Nebelhandgranaten
 - Sanitätsrucksack, Sprengrucksack, Schanzzeug, Leiter
 - Ersatz-Funkgerät PRC-163
 
-Kein weiterer Nachschub im Einsatz. *[MB: Mengen je Boxer prüfen und eintragen]*
+Kein weiterer Nachschub im Einsatz. *[MB: Mengen prüfen und eintragen]*
 
 ## Führungsunterstützung
 
@@ -109,11 +108,11 @@ Kein weiterer Nachschub im Einsatz. *[MB: Mengen je Boxer prüfen und eintragen]
 
 | Funkkreis | Frequenz | Führt | Teilnehmer | Hören mit |
 | --- | --- | --- | --- | --- |
-| Zugkanal | 40.0 MHz | ZF | ZTF, GF 1–3, Funker | stv. GF 1–3, Kommandanten 0–3 |
-| Bravo-1 | 41.0 MHz | GF 1 | stv. GF 1, Kommandant 1 | |
-| Bravo-2 | 42.0 MHz | GF 2 | stv. GF 2, Kommandant 2 | |
-| Bravo-3 | 43.0 MHz | GF 3 | stv. GF 3, Kommandant 3 | |
-| Bravo | 44.0 MHz | ZF | ZTF, Funker, Kommandant 0 | |
+| Zugkanal | 40.0 MHz | ZF | ZTF, GF 1–3, Funker | stv. GF 1–3, Kommandant |
+| Bravo-1 | 41.0 MHz | GF 1 | stv. GF 1 | |
+| Bravo-2 | 42.0 MHz | GF 2 | stv. GF 2 | |
+| Bravo-3 | 43.0 MHz | GF 3 | stv. GF 3 | |
+| Bravo | 44.0 MHz | ZF | ZTF, Funker, Kommandant | |
 
 Belegung der beiden Kanäle je Funkgerät:
 
@@ -124,10 +123,9 @@ Belegung der beiden Kanäle je Funkgerät:
 | Funker | PRC-77 | Zugkanal 40.0 | Bravo 44.0 |
 | Gruppenführer 1–3 | PRC-163 | Zugkanal 40.0 | eigene Gruppe 41.0 / 42.0 / 43.0 |
 | stv. Gruppenführer 1–3 | PRC-163 | Zugkanal 40.0 (mithören) | eigene Gruppe 41.0 / 42.0 / 43.0 |
-| Kommandant 1–3 | PRC-163 | eigene Gruppe 41.0 / 42.0 / 43.0 | Zugkanal 40.0 (mithören) |
-| Kommandant 0 | PRC-163 | Bravo 44.0 | Zugkanal 40.0 (mithören) |
+| Kommandant | PRC-163 | Bravo 44.0 | Zugkanal 40.0 (mithören) |
 
-- Die Gruppenführer führen ihre Gruppe einschließlich Boxer und Besatzung auf dem Gruppenkanal. Bravo fährt auf Boxer 0 und führt Bravo-Auf auf dem Kanal Bravo (44.0).
+- Die Gruppenführer führen ihre Gruppe auf dem Gruppenkanal. Der Zugtrupp fährt auf dem Boxer und führt Bravo-Auf auf dem Kanal Bravo (44.0).
 - Ein Kampfkanal für gemeinsam kämpfende Gruppen wird bei Bedarf vom ZF befohlen.
 - PRC-163: 32–68 MHz, PRC-77: 30–76 MHz, jeweils in 200-kHz-Schritten.
 - Schützen und Fahrer haben kein Funkgerät und werden mit Stimme geführt.
@@ -138,11 +136,11 @@ Belegung der beiden Kanäle je Funkgerät:
 - Grüner Rauch: eigene Kräfte
 - Weißer Rauch: Blenden
 
-### Truppstruktur (35 Spieler)
+### Truppstruktur (29 Spieler)
 
 - **Bravo – Zugtrupp (6):** Zugführer, Zugtruppführer, Funker, 2x UAV-Bediener, Schütze
 - **Bravo-1 bis Bravo-3 – Gruppen (je 7):** Gruppenführer, stv. Gruppenführer (AG40), MG-Schütze (MG5), MG-Hilfsschütze, 2x Panzerfaustschütze, Einsatzersthelfer B
-- **Bravo-Auf, Bravo-1-Auf bis Bravo-3-Auf – Besatzungen (je 2):** Kommandant, Fahrer
+- **Bravo-Auf – Besatzung (2):** Kommandant, Fahrer
 
 # Zusätzliche Informationen:
 
@@ -152,7 +150,7 @@ Belegung der beiden Kanäle je Funkgerät:
 # Weitere Details (nur für Slottingtool)
 
 - Karte: *Zarichne*
-- Eigene Kräfte: *Bundeswehr, Boxer-Zug (Flecktarn)*
+- Eigene Kräfte: *Bundeswehr, Infanteriezug mit einem Boxer (Flecktarn)*
 - Feindliche Kräfte: *FIA*, *Sowjetische Armee (Gegenangriff)*
 - Modset: *TTT Lobby* + *TTT Factions (Bundeswehr)* + *[MB: weitere]*
 - Vehicle-Shield: *[MB]*
