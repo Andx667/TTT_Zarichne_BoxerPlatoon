@@ -259,6 +259,292 @@ $grp GenericEntity {
   }
   coords 3038 10 1140
  }
+ TTT_Obj2_Post_MG_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{B523A6D7E1F8D667}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_MG"
+    }
+    m_vLookPosition 21.75 1.5 12.32
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2713.63 7.01888 1124.44
+ }
+ TTT_Obj2_Post_MG_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{29EDF9C93372A38C}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_MG"
+    }
+    m_vLookPosition 21.75 1.5 12.32
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2720.53 7.01888 1112.26
+ }
+ TTT_Obj2_Post_MG_3 {
+  components {
+   SCR_AISmartActionSentinelComponent "{43AA400354847525}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_MG"
+    }
+    m_vLookPosition -21.75 1.5 -12.32
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2705.23 7.01888 1119.97
+ }
+ TTT_Obj2_Post_Sentry1_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{D12B3EE215194D15}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry1"
+    }
+    m_vLookPosition 12.32 1.5 -21.75
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2720.01 7.01888 1108.45
+ }
+ TTT_Obj2_Post_Sentry1_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{C83747E3EF02D009}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry1"
+    }
+    m_vLookPosition 21.75 1.5 12.32
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2711.54 7.01888 1128.14
+ }
+ TTT_Obj2_Post_Sentry1_3 {
+  components {
+   SCR_AISmartActionSentinelComponent "{F31C4C6F428602AE}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry1"
+    }
+    m_vLookPosition 12.32 1.5 -21.75
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2716.09 7.01888 1106.23
+ }
+ TTT_Obj2_Post_Sentry2_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{E1863085B79B60D1}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry2"
+    }
+    m_vLookPosition 21.76 1.5 12.31
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2733.43 6.88327 1087.8
+ }
+ TTT_Obj2_Post_Sentry2_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{8C650E9260CB0909}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry2"
+    }
+    m_vLookPosition -21.76 1.5 -12.31
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2724.95 6.88324 1085.87
+ }
+ TTT_Obj2_Post_Sentry2_3 {
+  components {
+   SCR_AISmartActionSentinelComponent "{90F3539903B92DD2}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry2"
+    }
+    m_vLookPosition -21.76 1.5 -12.31
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2729.38 6.88321 1078.04
+ }
+ TTT_Obj2_Post_MG2_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{4E4CA4F6FDE6F615}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_MG2"
+    }
+    m_vLookPosition 21.87 1.5 12.12
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2753.0 7.80121 1151.19
+ }
+ TTT_Obj2_Post_MG2_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{1E4700EAE9A3C97A}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_MG2"
+    }
+    m_vLookPosition 21.87 1.5 12.12
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2757.36 7.80123 1143.32
+ }
+ TTT_Obj2_Post_MG2_3 {
+  components {
+   SCR_AISmartActionSentinelComponent "{F008DCD50FDF42E1}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_MG2"
+    }
+    m_vLookPosition 21.87 1.5 12.12
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2756.27 7.80123 1145.29
+ }
+ TTT_Obj2_Post_AT_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{68852839E317A5AA}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_AT"
+    }
+    m_vLookPosition 21.91 1.5 12.04
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2769.72 7.83715 1118.07
+ }
+ TTT_Obj2_Post_AT_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{6609848AAF3EE62C}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_AT"
+    }
+    m_vLookPosition 21.91 1.5 12.04
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2772.73 7.83715 1112.59
+ }
+ TTT_Obj2_Post_AT_3 {
+  components {
+   SCR_AISmartActionSentinelComponent "{F496E870A95613A5}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_AT"
+    }
+    m_vLookPosition 21.91 1.5 12.04
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2775.74 7.83715 1107.11
+ }
+ TTT_Obj2_Post_AT_4 {
+  components {
+   SCR_AISmartActionSentinelComponent "{FCCCB5EFC601AE42}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_AT"
+    }
+    m_vLookPosition -21.91 1.5 -12.04
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2764.04 7.83713 1110.96
+ }
+ TTT_Obj2_Post_AT_5 {
+  components {
+   SCR_AISmartActionSentinelComponent "{FF682710AD273265}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_AT"
+    }
+    m_vLookPosition -21.91 1.5 -12.04
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2768.38 7.83713 1103.07
+ }
+ TTT_Obj2_Post_Sharpshooter_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{9DDA1BB5CF0B2AA6}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sharpshooter"
+    }
+    m_vLookPosition 22.59 1.5 10.71
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2662.18 7.73833 1095.62
+ }
+ TTT_Obj2_Post_Sharpshooter_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{03ACA619FCA03539}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sharpshooter"
+    }
+    m_vLookPosition 22.59 1.5 10.71
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2660.26 7.73833 1099.69
+ }
+ TTT_Obj2_Post_Sharpshooter_3 {
+  components {
+   SCR_AISmartActionSentinelComponent "{2421AA20A7636720}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sharpshooter"
+    }
+    m_vLookPosition -10.71 1.5 22.59
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2657.38 7.73762 1103.49
+ }
+ TTT_Obj2_Post_Sentry3_1 {
+  components {
+   SCR_AISmartActionSentinelComponent "{56DB53A1E9218851}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry3"
+    }
+    m_vLookPosition 21.77 1.5 12.29
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2701.68 6.59375 1104.75
+ }
+ TTT_Obj2_Post_Sentry3_2 {
+  components {
+   SCR_AISmartActionSentinelComponent "{CA5E8E8F96B92919}" {
+    AIBehaviorTree "{12B4838160EDE026}AI/BehaviorTrees/SmartActions/SA_CoverPost.bt"
+    Tags {
+     "TTT_Obj2_Sentry3"
+    }
+    m_vLookPosition -21.77 1.5 -12.29
+    m_fLookDirectionRange 120
+   }
+  }
+  coords 2698.05 6.59375 1098.11
+ }
 }
 $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Components/Area.et" {
  Area_Obj1 {
@@ -610,11 +896,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords 0.9 1.15 2.87
@@ -625,17 +913,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_sObjectToSpawn "{6E725D44CA973C24}Prefabs/Groups/INDFOR/Group_FIA_SentryTeam.et"
           m_WaypointSet SCR_ScenarioFrameworkWaypointSet "{47678753448BE04E}" {
            m_aLayerName {
-            "Obj2_WP_House60_Defend"
+            "Obj2_WP_House60_Sentry"
            }
           }
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords 0.4 1.15 3.77
@@ -652,11 +942,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords 18.9 1.25 -28.13
@@ -673,11 +965,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords 38.6 2.15 34.87
@@ -694,11 +988,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords 50.9 1.85 9.57
@@ -715,11 +1011,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords -53.1 1.15 -11.53
@@ -736,11 +1034,13 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
           m_bConfigFilesSettingsOverrideExclude 1
           m_eReturnToPositionOriginType ALWAYS
           m_bInvestigate 0
+          m_iCombatMoveChance 0
+          m_iCombatCoverChance 0
           m_eCombatBehaviorType URBAN
           m_eCombatMovementType INDIVIDUAL
           m_iCombatInCoverDynamicCoverSearchChance 20
           m_bHoldPosition 1
-          m_iHoldPositionRadius 8
+          m_iHoldPositionRadius 5
          }
         }
         coords -10.7 1.15 -11.13
@@ -755,8 +1055,42 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{E761D735414F9615}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{B79EC50B496D8EA1}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_MG"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
+          m_fHoldingTime -1
+         }
+        }
+       }
+       coords 0 0 0
+      }
+      GenericEntity Obj2_WP_House60_Sentry : "{EBD91177954E8236}Prefabs/Systems/ScenarioFramework/Components/SlotWaypoint.et" {
+       components {
+        SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
+         m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{02842FAC4AF91A19}" {
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{6877249C520CA03B}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_Sentry1"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
           m_fHoldingTime -1
          }
         }
@@ -772,8 +1106,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{7C0B27BB6366F6F5}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{CA7DFFFED4355FBB}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_Sentry2"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
           m_fHoldingTime -1
          }
         }
@@ -789,8 +1134,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{69D5822BE3B8F044}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{BD21823A911E974F}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_MG2"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
           m_fHoldingTime -1
          }
         }
@@ -806,8 +1162,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{3338649AC37832BF}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{113F86333CB9C988}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_AT"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
           m_fHoldingTime -1
          }
         }
@@ -823,8 +1190,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{88D32C5BD10C07FC}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{35869E67AECDE2B7}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_Sharpshooter"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
           m_fHoldingTime -1
          }
         }
@@ -840,8 +1218,19 @@ $grp GenericEntity : "{C72F956E4AC6A6E7}Prefabs/Systems/ScenarioFramework/Compon
        components {
         SCR_ScenarioFrameworkSlotWaypoint "{5EEEE11FAD8EE85C}" {
          m_Waypoint SCR_ScenarioFrameworkWaypointDefend "{208C15610455AF58}" {
-          m_fCompletionRadius 10
-          m_sWaypointPrefab "{1E4818C263E3AB78}Prefabs/AI/Waypoints/AIWaypoint_Defend_Small_CO_Interior.et"
+          m_bClearDefaultDefendPresets 1
+          m_aDefendPresets {
+           SCR_DefendWaypointPreset "{72354088A099A83E}" {
+            m_sName "House"
+            m_bUseTurrets 0
+            m_fFractionOfSA 1
+            m_aTagsForSearch {
+             "TTT_Obj2_Sentry3"
+            }
+           }
+          }
+          m_fCompletionRadius 15
+          m_sWaypointPrefab "{93291E72AC23930F}Prefabs/AI/Waypoints/AIWaypoint_Defend.et"
           m_fHoldingTime -1
          }
         }
